@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="OK影视 全量直播目录" group-title="OK影视/VPS中转",OK影视 全量直播目录
+http://8.148.8.17:18899/hls/10875560/channels.m3u
