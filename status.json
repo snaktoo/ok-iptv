@@ -1,11 +1,21 @@
 {
+  "generated": "2026-12-16 20:21:19",
   "counts": {
-    "huya_yiqikan": 789,
-    "huya_yuanchuang": 243,
-    "douyu_yuanchuangip": 778,
-    "douyu_yiqikan": 135,
-    "cctv": 19,
+    "huya_yiqikan": 703,
+    "huya_yuanchuang": 200,
+    "douyu_yuanchuangip": 756,
+    "douyu_mangotv_vod": 1366,
+    "cctv": 26,
     "weishi": 26
   },
-  "generated": "2026-12-16 14:25:16"
+  "index_total": 3077,
+  "files": {
+    "huya_yiqikan.m3u": 703,
+    "huya_yuanchuang.m3u": 200,
+    "douyu_yuanchuangip.m3u": 756,
+    "douyu_mangotv_vod.m3u": 1366,
+    "cctv.m3u": 26,
+    "weishi.m3u": 26,
+    "index.m3u": 3077
+  }
 }

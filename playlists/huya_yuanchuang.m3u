@@ -1,488 +1,402 @@
 #EXTM3U
-# 虎牙 原创 VPS 全量房间目录
+# 虎牙 原创
 #EXTINF:-1 tvg-name="7块说故事 - 《千王之王之重出江湖》第21集" group-title="虎牙/原创",7块说故事 - 《千王之王之重出江湖》第21集
-http://8.148.8.17:18899/hls/27661804/index.m3u8
+https://al.flv.huya.com/src/1199613811997-1199613811997-5660493792042549248-2399227747450-10057-A-0-1.flv?wsSecret=b7cb6613a7aba7027952a14ac05e47eb&wsTime=6b1e5035&ctype=huya_live&fs=bgct&seqid=1797160774994&u=3161551360&sdk_sid=1797148425184&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="A皮皮 - 我是一颗小虎牙" group-title="虎牙/原创",A皮皮 - 我是一颗小虎牙
-http://8.148.8.17:18899/hls/30375641/index.m3u8
+https://al.flv.huya.com/src/2371995576-2371995576-10187643425176682496-4744114608-10057-A-0-1.flv?wsSecret=c4ca093aa7e8f529b85215ffd25413b4&wsTime=6b1e506e&ctype=huya_live&fs=bgct&seqid=1797160829593&u=3160836352&sdk_sid=1797148482576&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="DD-解说 - 1" group-title="虎牙/原创",DD-解说 - 1
-http://8.148.8.17:18899/hls/25650806/index.m3u8
+https://al.flv.huya.com/src/1199588542242-1199588542242-5551961020739616768-2399177207940-10057-A-0-1.flv?wsSecret=95967e5276a34562fc0adbc15cf0d0e0&wsTime=6b1e5032&ctype=huya_live&fs=bgct&seqid=1797160769287&u=3160751872&sdk_sid=1797148422600&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="HagnaChannel - 萨瓦迪卡 嗯哼哥 铃铛大叔 咕咕脆 皮弄" group-title="虎牙/原创",HagnaChannel - 萨瓦迪卡 嗯哼哥 铃铛大叔 咕咕脆 皮弄
-http://8.148.8.17:18899/hls/24692390/index.m3u8
+https://al.flv.huya.com/src/1199576814719-1199576814719-5501591692991528960-2399153752894-10057-A-0-1.flv?wsSecret=42f8dc7b2fc648c53f0b40f28f54f27e&wsTime=6b1e502f&ctype=huya_live&fs=bgct&seqid=1797160770498&u=3161536000&sdk_sid=1797148420748&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="HeungsamsFamily - 【兴森一家】深渊巨口洋葱战神 三口一头猪" group-title="虎牙/原创",HeungsamsFamily - 【兴森一家】深渊巨口洋葱战神 三口一头猪
-http://8.148.8.17:18899/hls/29487319/index.m3u8
+https://al.flv.huya.com/src/1199637632429-1199637632429-5762801768459141120-2399275388314-10057-A-0-1.flv?wsSecret=8a515184579706e92a98316444565b98&wsTime=6b1e5041&ctype=huya_live&fs=bgct&seqid=1797160783735&u=3160570368&sdk_sid=1797148437757&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="Joey-王祖贤 - 港片女神王祖贤经典电影一起看～" group-title="虎牙/原创",Joey-王祖贤 - 港片女神王祖贤经典电影一起看～
-http://8.148.8.17:18899/hls/30631750/index.m3u8
+https://al.flv.huya.com/src/1239543465891-1239543465891-11136354743985635328-2479087055238-10057-A-0-1-aibeauty.flv?wsSecret=52407af4d2846a6488822a311437bf1f&wsTime=6b1e507f&ctype=huya_live&fs=bgct&seqid=1797160847792&u=3161017600&sdk_sid=1797148500067&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="LX娱乐-招主播 - 三叉戟··" group-title="虎牙/原创",LX娱乐-招主播 - 三叉戟··
-http://8.148.8.17:18899/hls/28259384/index.m3u8
+https://al.flv.huya.com/src/1199621650345-1199621650345-5694159240357216256-2399243424146-10057-A-0-1.flv?wsSecret=291a3418797c19300462b673892d3b19&wsTime=6b1e503e&ctype=huya_live&fs=bgct&seqid=1797160782496&u=3161162496&sdk_sid=1797148434205&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="NUAA- - 三叉戟" group-title="虎牙/原创",NUAA- - 三叉戟
-http://8.148.8.17:18899/hls/18527383/index.m3u8
+https://tx.flv.huya.com/src/1446869405-1446869405-0-2893862266-10057-A-1764528580-1.flv?wsSecret=6adaf25953bc10c991a219efc9c3c9bc&wsTime=6b1e501e&ctype=huya_live&fs=bgct&seqid=1797160746300&u=3159474176&sdk_sid=1797148404604&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="SJ-倾甜 - 接着奏乐接着舞" group-title="虎牙/原创",SJ-倾甜 - 接着奏乐接着舞
-http://8.148.8.17:18899/hls/396729/index.m3u8
-#EXTINF:-1 tvg-name="SJ-安安【小兔子】 - 聊斋" group-title="虎牙/原创",SJ-安安【小兔子】 - 聊斋
-http://8.148.8.17:18899/hls/25132963/index.m3u8
+https://tx.flv.huya.com/src/1199549894244-1199549894244-5385969133273743360-2399099911944-10057-A-0-1.flv?wsSecret=66f0e1834f6f06885060da19408afc41&wsTime=6b1e50c0&ctype=huya_live&fs=bgct&seqid=1797160912641&u=3159651840&sdk_sid=1797148570251&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="S哥影视 - 荒野独居第2季07集：野外蒸桑拿，继续造船，编织渔网" group-title="虎牙/原创",S哥影视 - 荒野独居第2季07集：野外蒸桑拿，继续造船，编织渔网
-http://8.148.8.17:18899/hls/24720260/index.m3u8
-#EXTINF:-1 tvg-name="Up-絮絮 - 蜡笔小新" group-title="虎牙/原创",Up-絮絮 - 蜡笔小新
-http://8.148.8.17:18899/hls/126859/index.m3u8
+https://al.flv.huya.com/src/1199577085634-1199577085634-5502755264056524800-2399154294724-10057-A-0-1.flv?wsSecret=e5c96f229874fba2efb4a2a5f71eb761&wsTime=6b1e5026&ctype=huya_live&fs=bgct&seqid=1797160765334&u=3160995584&sdk_sid=1797148417695&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="Wechatt - 豆瓣经典不断" group-title="虎牙/原创",Wechatt - 豆瓣经典不断
-http://8.148.8.17:18899/hls/30535002/index.m3u8
+https://al.flv.huya.com/src/1199651205575-1199651205575-0-2399302534606-10057-A-1763821433-1.flv?wsSecret=ff220621114a4fee09d67d6caf89413a&wsTime=6b1e5076&ctype=huya_live&fs=bgct&seqid=1797160840740&u=3161544192&sdk_sid=1797148490958&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="YeShi小哥 - 【YES小哥】秋风起，竹竿摇，小小山核桃满地跑" group-title="虎牙/原创",YeShi小哥 - 【YES小哥】秋风起，竹竿摇，小小山核桃满地跑
-http://8.148.8.17:18899/hls/14363949/index.m3u8
+https://al.flv.huya.com/src/94525224-2656999522-11411726052477632512-3724460598-10057-A-0-1.flv?wsSecret=87c4cc33056dfd5c607f23d8b72856e3&wsTime=6b1e4ff8&ctype=huya_live&fs=bgct&seqid=1797160712251&u=3159124224&sdk_sid=1797148371922&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="Ziyo、 - 让一台冲锋车消失" group-title="虎牙/原创",Ziyo、 - 让一台冲锋车消失
-http://8.148.8.17:18899/hls/30944476/index.m3u8
-#EXTINF:-1 tvg-name="baby丶贝贝 - 武汉妹子真人直播~上千部电影任你投票哈~" group-title="虎牙/原创",baby丶贝贝 - 武汉妹子真人直播~上千部电影任你投票哈~
-http://8.148.8.17:18899/hls/30697189/index.m3u8
+https://tx.flv.huya.com/src/1199653676094-1199653676094-0-2399307475644-10057-A-1763918992-1.flv?wsSecret=71a26a043a67e0316822c7b42cf25ab5&wsTime=6b1e508b&ctype=huya_live&fs=bgct&seqid=1797160861841&u=3160514048&sdk_sid=1797148516083&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="gaoxiang - 绍电斯诺克比赛" group-title="虎牙/原创",gaoxiang - 绍电斯诺克比赛
-http://8.148.8.17:18899/hls/28148214/index.m3u8
+https://tx.flv.huya.com/src/1199579475277-1199579475277-5513018702590640128-2399159074010-10057-A-0-1.flv?wsSecret=4b861f8ebf0f32130975a555bf11d412&wsTime=6b1e5047&ctype=huya_live&fs=bgct&seqid=1797160788452&u=3160057600&sdk_sid=1797148444477&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="、午饭有鱼有虾 - 古灵精探" group-title="虎牙/原创",、午饭有鱼有虾 - 古灵精探
-http://8.148.8.17:18899/hls/31091335/index.m3u8
-#EXTINF:-1 tvg-name="【炊烟大壮】 - 一个学废了的野厨子【已更新】炊烟大壮" group-title="虎牙/原创",【炊烟大壮】 - 一个学废了的野厨子【已更新】炊烟大壮
-http://8.148.8.17:18899/hls/24782284/index.m3u8
+https://tx.flv.huya.com/src/2350454341-2350454341-10095124525336231936-4701032138-10057-A-0-1.flv?wsSecret=1b2c85930088c25b31e58c893a3137c9&wsTime=6b1e5095&ctype=huya_live&fs=bgct&seqid=1797160885849&u=3161296640&sdk_sid=1797148537034&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="一哥爱解说 - 荒野小黑的传奇逆袭之路，雨林求生800天，最原始的方式收割麦穗" group-title="虎牙/原创",一哥爱解说 - 荒野小黑的传奇逆袭之路，雨林求生800天，最原始的方式收割麦穗
-http://8.148.8.17:18899/hls/28806915/index.m3u8
+https://al.flv.huya.com/src/1199629101795-1199629101795-5726162974414995456-2399258327046-10057-A-0-1.flv?wsSecret=72754e83efb96a81b16662a87114d30b&wsTime=6b1e5046&ctype=huya_live&fs=bgct&seqid=1797160792841&u=3161152768&sdk_sid=1797148444588&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="专情于你 - 重回高中！他带着前世记忆，死缠那个想躲他的女孩" group-title="虎牙/原创",专情于你 - 重回高中！他带着前世记忆，死缠那个想躲他的女孩
-http://8.148.8.17:18899/hls/31015382/index.m3u8
+https://al.flv.huya.com/src/1199655635574-1199655635574-5840124687459287040-2399311394604-10057-A-0-1.flv?wsSecret=5527ee042a4c6daf73dda916b5504583&wsTime=6b1e50a6&ctype=huya_live&fs=bgct&seqid=1797160886473&u=3160902656&sdk_sid=1797148539197&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="东方先生i - 太残忍，因为人类的贪婪，导致老虎被残忍杀害，骨肉分离！" group-title="虎牙/原创",东方先生i - 太残忍，因为人类的贪婪，导致老虎被残忍杀害，骨肉分离！
-http://8.148.8.17:18899/hls/24396323/index.m3u8
-#EXTINF:-1 tvg-name="丹如雪 - 滚滚长江" group-title="虎牙/原创",丹如雪 - 滚滚长江
-http://8.148.8.17:18899/hls/30974902/index.m3u8
+https://al.flv.huya.com/src/1199524398220-1199524398220-5276464544015712256-2399048919896-10057-A-0-1.flv?wsSecret=bac811cba07ef9dfc23cb83d12719c13&wsTime=6b1e5023&ctype=huya_live&fs=bgct&seqid=1797160756133&u=3161165312&sdk_sid=1797148407831&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="乔我说动漫频道 - 58上/63历代火影们！出列！！" group-title="虎牙/原创",乔我说动漫频道 - 58上/63历代火影们！出列！！
-http://8.148.8.17:18899/hls/17941367/index.m3u8
+https://al.flv.huya.com/src/1199513582384-1199513582384-5230010882116812800-2399027288224-10057-A-0-1.flv?wsSecret=2b509986a60df8979e9a5560a9d1dcd6&wsTime=6b1e5009&ctype=huya_live&fs=bgct&seqid=1797160729394&u=3159632640&sdk_sid=1797148387079&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="乔我说游戏频道 - 【权力的游戏】提利昂故事线01" group-title="虎牙/原创",乔我说游戏频道 - 【权力的游戏】提利昂故事线01
-http://8.148.8.17:18899/hls/17943364/index.m3u8
+https://al.flv.huya.com/src/1446420010-1446420010-6212326639229992960-4637074750-10057-A-0-1.flv?wsSecret=159ae0f316c1626328ea41fbfee4529e&wsTime=6b1e5014&ctype=huya_live&fs=bgct&seqid=1797160734699&u=3159517440&sdk_sid=1797148392834&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="九叔林正英 - 英叔归来，速速来看！" group-title="虎牙/原创",九叔林正英 - 英叔归来，速速来看！
-http://8.148.8.17:18899/hls/30631704/index.m3u8
+https://al.flv.huya.com/src/1239543465845-1239543465845-11136354546417139712-2479087055146-10057-A-0-1-aibeauty.flv?wsSecret=b297450369262ffcab8ba92ee39fcceb&wsTime=6b1e5080&ctype=huya_live&fs=bgct&seqid=1797160848415&u=3160912128&sdk_sid=1797148501102&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="五哥观影团 - 隋唐英雄之薛刚反唐" group-title="虎牙/原创",五哥观影团 - 隋唐英雄之薛刚反唐
-http://8.148.8.17:18899/hls/30307366/index.m3u8
+https://al.flv.huya.com/src/1199646973138-1199646973138-5802919808135593984-2399294069732-10057-A-0-1.flv?wsSecret=1352d6bd51a52e05efa7b53e5b1a79b5&wsTime=6b1e505d&ctype=huya_live&fs=bgct&seqid=1797160815041&u=3161383680&sdk_sid=1797148465886&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="亮哥讲电影 - 《超新约全书》" group-title="虎牙/原创",亮哥讲电影 - 《超新约全书》
-http://8.148.8.17:18899/hls/16144175/index.m3u8
+https://al.flv.huya.com/src/94525224-2705821608-11621415315170131968-986759016-10057-A-0-1.flv?wsSecret=8023a1d9fdafa68ddd58b68d61aa96e9&wsTime=6b1e5000&ctype=huya_live&fs=bgct&seqid=1797160720925&u=3159961600&sdk_sid=1797148377325&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="伊太刀 - 【刀刀陪看】互动电影直播间" group-title="虎牙/原创",伊太刀 - 【刀刀陪看】互动电影直播间
-http://8.148.8.17:18899/hls/31235261/index.m3u8
+https://al.flv.huya.com/src/1199514333883-1199514333883-7671877587748331591-2399028791222-10057-A-1786282788-1.flv?wsSecret=ccfd900b8750b3be7958288c87bfc08f&wsTime=6b1e50a2&ctype=huya_live&fs=bgct&seqid=1797160905046&u=3161237504&sdk_sid=1797148556462&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="余小二哦 - 【龙珠超】悟空变身超赛神3" group-title="虎牙/原创",余小二哦 - 【龙珠超】悟空变身超赛神3
-http://8.148.8.17:18899/hls/10279885/index.m3u8
-#EXTINF:-1 tvg-name="依一不吃香菜 - 精彩" group-title="虎牙/原创",依一不吃香菜 - 精彩
-http://8.148.8.17:18899/hls/31307996/index.m3u8
+https://al.flv.huya.com/src/146501201-146501201-629217867119722496-293125858-10057-A-0-1.flv?wsSecret=efd2b50ba09e0a79e1401315e0c012fb&wsTime=6b1e4ffb&ctype=huya_live&fs=bgct&seqid=1797160708863&u=3159231488&sdk_sid=1797148368115&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="偶看见常威在打来福 - 雍正王朝，年羹尧四爷八爷抢皇位李卫当官" group-title="虎牙/原创",偶看见常威在打来福 - 雍正王朝，年羹尧四爷八爷抢皇位李卫当官
-http://8.148.8.17:18899/hls/30627334/index.m3u8
+https://tx.flv.huya.com/src/1199652466064-1199652466064-5826511745664942080-2399305055584-10057-A-0-1.flv?wsSecret=867f5a0d7a1938271ab05f30d708c562&wsTime=6b1e5078&ctype=huya_live&fs=bgct&seqid=1797160837640&u=3160220672&sdk_sid=1797148493028&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="元元 - 陪哥哥一起看经典动作片" group-title="虎牙/原创",元元 - 陪哥哥一起看经典动作片
-http://8.148.8.17:18899/hls/30080212/index.m3u8
+https://al.flv.huya.com/src/1239543153948-1239543153948-11135014959002419200-2479086431352-10057-A-0-1-aibeauty.flv?wsSecret=5e2d7636a4e32459c1e4a905f2d3490c&wsTime=6b1e504d&ctype=huya_live&fs=bgct&seqid=1797160795671&u=3160680960&sdk_sid=1797148449261&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="全糖艳麦zoo - 士兵突袭   许三多" group-title="虎牙/原创",全糖艳麦zoo - 士兵突袭   许三多
-http://8.148.8.17:18899/hls/31183563/index.m3u8
-#EXTINF:-1 tvg-name="冯小刚-导演 - 冯导电影合集，确定不来一起看看？" group-title="虎牙/原创",冯小刚-导演 - 冯导电影合集，确定不来一起看看？
-http://8.148.8.17:18899/hls/30631756/index.m3u8
+https://al.flv.huya.com/src/1199662746849-1199662746849-0-2399325617154-10057-A-1772089981-1.flv?wsSecret=c7de18f639d0a6915a05b07b3fb432e7&wsTime=6b1e50b6&ctype=huya_live&fs=bgct&seqid=1797160906093&u=3161306880&sdk_sid=1797148557238&ratio=0&t=100&ver=1&sv=2401090219&codec=264
+#EXTINF:-1 tvg-name="冯小刚-导演 -  冯导电影合集，确定不来一起看看？" group-title="虎牙/原创",冯小刚-导演 -  冯导电影合集，确定不来一起看看？
+https://al.flv.huya.com/src/1239543465896-1239543465896-11136354765460471808-2479087055248-10057-A-0-1.flv?wsSecret=8012132b748eee4fced56547b09ed910&wsTime=6b1e508b&ctype=huya_live&fs=bgct&seqid=1797160860690&u=3160570880&sdk_sid=1797148514710&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="冰冰酱嘛 - 李连杰黄飞鸿系列" group-title="虎牙/原创",冰冰酱嘛 - 李连杰黄飞鸿系列
-http://8.148.8.17:18899/hls/30650512/index.m3u8
+https://al.flv.huya.com/src/1199652671656-1199652671656-0-2399305466768-10057-A-1790736485-1.flv?wsSecret=d63a77587d6642f4ba556026a3dd289f&wsTime=6b1e508a&ctype=huya_live&fs=bgct&seqid=1797160860256&u=3160819456&sdk_sid=1797148513305&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="凌婫婫 - 来找座山雕靠窑了" group-title="虎牙/原创",凌婫婫 - 来找座山雕靠窑了
-http://8.148.8.17:18899/hls/31305388/index.m3u8
+https://al.flv.huya.com/src/1199612052282-1199612052282-0-2399224228020-10057-A-1783844275-1.flv?wsSecret=d3d2ec0588799ec3f150bab2a529d82f&wsTime=6b1e50c2&ctype=huya_live&fs=bgct&seqid=1797160910785&u=3159674880&sdk_sid=1797148568305&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="几寒电影 - 三国演义" group-title="虎牙/原创",几寒电影 - 三国演义
-http://8.148.8.17:18899/hls/30296971/index.m3u8
+https://al.flv.huya.com/src/1199646495673-1199646495673-5800869111575609344-2399293114802-10057-A-0-1.flv?wsSecret=c2dd5bfc8aa80086c183aa376c7dc8b1&wsTime=6b1e5056&ctype=huya_live&fs=bgct&seqid=1797160800229&u=3159277056&sdk_sid=1797148459303&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="剧能说 - 连城诀40" group-title="虎牙/原创",剧能说 - 连城诀40
-http://8.148.8.17:18899/hls/30298490/index.m3u8
+https://al.flv.huya.com/src/1199647039323-1199647039323-5803204070546079744-2399294202102-10057-A-0-1.flv?wsSecret=905a1e463b361bbdc5e293932e5bcae3&wsTime=6b1e5061&ctype=huya_live&fs=bgct&seqid=1797160814717&u=3160185088&sdk_sid=1797148470244&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="剧迷大本营 - 婚碎、屋邪、恨尽，爱归" group-title="虎牙/原创",剧迷大本营 - 婚碎、屋邪、恨尽，爱归
-http://8.148.8.17:18899/hls/21688738/index.m3u8
+https://al.flv.huya.com/src/1259521345606-1259521345606-4706974394784677888-2519042814668-10057-A-0-1.flv?wsSecret=7f31d65a06d3f2ed1d5a3e424dc809d9&wsTime=6b1e501d&ctype=huya_live&fs=bgct&seqid=1797160750357&u=3161207296&sdk_sid=1797148401891&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="力哥影視 - 荒岛上的远古巨蜥，遇上远古巨蟒，谁会更胜一筹" group-title="虎牙/原创",力哥影視 - 荒岛上的远古巨蜥，遇上远古巨蟒，谁会更胜一筹
-http://8.148.8.17:18899/hls/23419131/index.m3u8
+https://al.flv.huya.com/src/1199557791348-1199557791348-5419886936686854144-2399115706152-10057-A-0-1.flv?wsSecret=cfc6e14078c5160587ccba9f8daa36c6&wsTime=6b1e5021&ctype=huya_live&fs=bgct&seqid=1797160749606&u=3160180736&sdk_sid=1797148405150&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="南西视频 - 807-811" group-title="虎牙/原创",南西视频 - 807-811
-http://8.148.8.17:18899/hls/16913382/index.m3u8
-#EXTINF:-1 tvg-name="古个哒 - 桃园结义" group-title="虎牙/原创",古个哒 - 桃园结义
-http://8.148.8.17:18899/hls/31140717/index.m3u8
+https://al.flv.huya.com/src/1199512045291-1199512045291-5223409117950902272-2399024214038-10057-A-0-1.flv?wsSecret=581969287d16198fbefc2f2ecfcba43f&wsTime=6b1e5001&ctype=huya_live&fs=bgct&seqid=1797160724935&u=3159170816&sdk_sid=1797148384424&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="君子杉 - 特效拉满《阿凡达：水之道》1080P" group-title="虎牙/原创",君子杉 - 特效拉满《阿凡达：水之道》1080P
-http://8.148.8.17:18899/hls/15321830/index.m3u8
+https://al.flv.huya.com/src/5338559-5338559-22928936312766464-10800574-10057-A-0-1.flv?wsSecret=f50e8792b889f595d9074b5a86e1a649&wsTime=6b1e5001&ctype=huya_live&fs=bgct&seqid=1797160720014&u=3160740864&sdk_sid=1797148373370&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="君知钩看了 - 双谍姐妹花 黎明前的抉择" group-title="虎牙/原创",君知钩看了 - 双谍姐妹花 黎明前的抉择
-http://8.148.8.17:18899/hls/30307439/index.m3u8
+https://al.flv.huya.com/src/1199647229931-1199647229931-5804022725672435712-2399294583318-10057-A-0-1.flv?wsSecret=359f441809d23ee6b900224329ca55df&wsTime=6b1e505f&ctype=huya_live&fs=bgct&seqid=1797160812675&u=3160454144&sdk_sid=1797148467151&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="君陌观影 - 暴力美学最经典之作，一口气看完《杀死比尔》 #一剪到底  #杀死比尔" group-title="虎牙/原创",君陌观影 - 暴力美学最经典之作，一口气看完《杀死比尔》 #一剪到底  #杀死比尔
-http://8.148.8.17:18899/hls/29420446/index.m3u8
+https://al.flv.huya.com/src/1259514688334-1259514688334-4678381629264101376-2519029500124-10057-A-0-1.flv?wsSecret=665959a421efe99f8e913da22dc1a60a&wsTime=6b1e502a&ctype=huya_live&fs=bgct&seqid=1797160783626&u=3161134336&sdk_sid=1797148435445&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="吾聊电影 - 火爆全网的动画，殖民者把狐妖做成机器人，最后拍卖" group-title="虎牙/原创",吾聊电影 - 火爆全网的动画，殖民者把狐妖做成机器人，最后拍卖
-http://8.148.8.17:18899/hls/16424416/index.m3u8
+https://al.flv.huya.com/src/94525224-2711961022-11647783897516736512-3195245956-10057-A-0-1.flv?wsSecret=db231644ca2004d2cd81546960d8aa6e&wsTime=6b1e5005&ctype=huya_live&fs=bgct&seqid=1797160718019&u=3159106048&sdk_sid=1797148377761&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="告别烦恼 - 主妇复仇 × 总裁老妈 × 手机猎杀" group-title="虎牙/原创",告别烦恼 - 主妇复仇 × 总裁老妈 × 手机猎杀
-http://8.148.8.17:18899/hls/31001889/index.m3u8
+https://al.flv.huya.com/src/1279543293294-1279543293294-16913608622129283072-2559086710044-10057-A-0-1.flv?wsSecret=81bd03f9e1bada53349f25c594188f69&wsTime=6b1e509a&ctype=huya_live&fs=bgct&seqid=1797160868233&u=3159447296&sdk_sid=1797148526642&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="周星驰--喜剧之王 - 喜剧之王周星驰经典电影 一起来看！！" group-title="虎牙/原创",周星驰--喜剧之王 - 喜剧之王周星驰经典电影 一起来看！！
-http://8.148.8.17:18899/hls/30631741/index.m3u8
+https://al.flv.huya.com/src/1239543465882-1239543465882-11136354705330929664-2479087055220-10057-A-0-1-aibeauty.flv?wsSecret=513b31eaa59c30143801f80b9c55a07e&wsTime=6b1e5081&ctype=huya_live&fs=bgct&seqid=1797160851329&u=3161595904&sdk_sid=1797148501345&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="咔咔一顿玩 - 我是一颗小虎牙" group-title="虎牙/原创",咔咔一顿玩 - 我是一颗小虎牙
-http://8.148.8.17:18899/hls/30824456/index.m3u8
+https://al.flv.huya.com/src/1199655493467-1199655493467-5839514342541754368-2399311110390-10057-A-0-1.flv?wsSecret=3c02425b691cdb574c4fe92dc1063514&wsTime=6b1e508a&ctype=huya_live&fs=bgct&seqid=1797160851467&u=3159286272&sdk_sid=1797148510505&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="哀是麦子的球迷 - 史上最骚最燃解说！进来一起燃！" group-title="虎牙/原创",哀是麦子的球迷 - 史上最骚最燃解说！进来一起燃！
-http://8.148.8.17:18899/hls/16162176/index.m3u8
+https://al.flv.huya.com/src/94525224-2706361404-11623733721336643584-2671908056-10057-A-0-1.flv?wsSecret=4e90330baab615085a374992aea793ad&wsTime=6b1e5007&ctype=huya_live&fs=bgct&seqid=1797160730899&u=3161378304&sdk_sid=1797148381765&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="唯倜得同行 - 芈月传 大秦女强人，历史上第一位太后" group-title="虎牙/原创",唯倜得同行 - 芈月传 大秦女强人，历史上第一位太后
-http://8.148.8.17:18899/hls/30311525/index.m3u8
+https://al.flv.huya.com/src/1199647278933-1199647278933-5804233187659874304-2399294681322-10057-A-0-1.flv?wsSecret=2f4aacfa84b4db64263bd5ff0c074155&wsTime=6b1e5069&ctype=huya_live&fs=bgct&seqid=1797160819901&u=3159618048&sdk_sid=1797148477643&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="喜剧大赏 - 经典喜剧一览，重返当年欢乐！" group-title="虎牙/原创",喜剧大赏 - 经典喜剧一览，重返当年欢乐！
-http://8.148.8.17:18899/hls/30631713/index.m3u8
+https://al.flv.huya.com/src/1239543465854-1239543465854-11136354585071845376-2479087055164-10057-A-0-1.flv?wsSecret=1397cb7714390a24ba72bf6141f10e8c&wsTime=6b1e5075&ctype=huya_live&fs=bgct&seqid=1797160844331&u=3161341696&sdk_sid=1797148495340&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="喵哇塞 - 韩剧花郎 超美女主高雅拉" group-title="虎牙/原创",喵哇塞 - 韩剧花郎 超美女主高雅拉
-http://8.148.8.17:18899/hls/30344013/index.m3u8
+https://al.flv.huya.com/src/1199648031905-1199648031905-5807467177774678016-2399296187266-10057-A-0-1.flv?wsSecret=fa93ce0a723622a2b6a61f3a4c7cf8f8&wsTime=6b1e5068&ctype=huya_live&fs=bgct&seqid=1797160823830&u=3160772864&sdk_sid=1797148477061&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="圆圆元仔 - 鬼吹灯系列 ~" group-title="虎牙/原创",圆圆元仔 - 鬼吹灯系列 ~
-http://8.148.8.17:18899/hls/30574220/index.m3u8
+https://al.flv.huya.com/src/1199619729010-1199619729010-5685907169367556096-2399239581476-10057-A-0-1.flv?wsSecret=5169360fc351636f741888eab4c989a2&wsTime=6b1e5077&ctype=huya_live&fs=bgct&seqid=1797160832910&u=3159321600&sdk_sid=1797148491810&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="圆圆可爱妹 - 千年血战篇" group-title="虎牙/原创",圆圆可爱妹 - 千年血战篇
-http://8.148.8.17:18899/hls/31311956/index.m3u8
+https://tx.flv.huya.com/src/1199666020193-1199666020193-0-2399332163842-10057-A-1783711897-1.flv?wsSecret=c748d5a53e5e566fb233e5c5fe94143f&wsTime=6b1e50b4&ctype=huya_live&fs=bgct&seqid=1797160909817&u=3159997184&sdk_sid=1797148566078&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="圣逗事 - 爆笑吃鸡：决赛圈遇奇葩死法，谁能帮我看看我是怎么死的" group-title="虎牙/原创",圣逗事 - 爆笑吃鸡：决赛圈遇奇葩死法，谁能帮我看看我是怎么死的
-http://8.148.8.17:18899/hls/18390254/index.m3u8
+https://al.flv.huya.com/src/1199515057776-1199515057776-5236347642505592832-2399030239008-10057-A-0-1.flv?wsSecret=7559f167dba576f1c3c51aa19aefe6f0&wsTime=6b1e500a&ctype=huya_live&fs=bgct&seqid=1797160734010&u=3160499968&sdk_sid=1797148388307&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="夏夜小妖咪 - 洪金宝元彪成龙合作电影" group-title="虎牙/原创",夏夜小妖咪 - 洪金宝元彪成龙合作电影
-http://8.148.8.17:18899/hls/31312768/index.m3u8
+https://tx.flv.huya.com/src/1199666027824-1199666027824-0-2399332179104-10057-A-1783604653-1.flv?wsSecret=ff265512f498fb18808b0bd1640e6c57&wsTime=6b1e50be&ctype=huya_live&fs=bgct&seqid=1797160912507&u=3161581824&sdk_sid=1797148562578&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="夜萝莉宝宝 - 小众冷门佳片" group-title="虎牙/原创",夜萝莉宝宝 - 小众冷门佳片
-http://8.148.8.17:18899/hls/30968485/index.m3u8
+https://al.flv.huya.com/src/1199658253673-1199658253673-0-2399316630802-10057-A-1764572022-1.flv?wsSecret=297eaed7b8cefd8346bc3c7bc0e3e3ad&wsTime=6b1e507b&ctype=huya_live&fs=bgct&seqid=1797160868338&u=3161355008&sdk_sid=1797148519295&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="大墨电影 - 神奇的测试机" group-title="虎牙/原创",大墨电影 - 神奇的测试机
-http://8.148.8.17:18899/hls/29458834/index.m3u8
-#EXTINF:-1 tvg-name="大朴观影 - 搞笑 僵尸  鬼片" group-title="虎牙/原创",大朴观影 - 搞笑 僵尸  鬼片
-http://8.148.8.17:18899/hls/31007237/index.m3u8
+https://al.flv.huya.com/src/1199637345468-1199637345468-5761569280348913664-2399274814392-10057-A-0-1.flv?wsSecret=b577165ffde29bc05aeb9318b5d22fdb&wsTime=6b1e5040&ctype=huya_live&fs=bgct&seqid=1797160782507&u=3160531712&sdk_sid=1797148436680&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="大梨o - 恐怖喜剧僵尸先生 新僵尸先生 林正英~" group-title="虎牙/原创",大梨o - 恐怖喜剧僵尸先生 新僵尸先生 林正英~
-http://8.148.8.17:18899/hls/30830295/index.m3u8
+https://al.flv.huya.com/src/1199655571207-1199655571207-5839848233299345408-2399311265870-10057-A-0-1.flv?wsSecret=1149e0750b2135ab8ebd207fe1adbd6f&wsTime=6b1e5094&ctype=huya_live&fs=bgct&seqid=1797160866822&u=3160337920&sdk_sid=1797148521752&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="大潘影视 - 旷世真情 古代爱情故事" group-title="虎牙/原创",大潘影视 - 旷世真情 古代爱情故事
-http://8.148.8.17:18899/hls/30439834/index.m3u8
+https://al.flv.huya.com/src/1199649390929-1199649390929-5813304141409157120-2399298905314-10057-A-0-1.flv?wsSecret=af509edcd86593d3f258a4a7abc91d3b&wsTime=6b1e5074&ctype=huya_live&fs=bgct&seqid=1797160833074&u=3160232448&sdk_sid=1797148488416&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="大神影视 - 一起看纪晓岚调戏和珅" group-title="虎牙/原创",大神影视 - 一起看纪晓岚调戏和珅
-http://8.148.8.17:18899/hls/30297011/index.m3u8
+https://al.flv.huya.com/src/1199647025000-1199647025000-5803142553729499136-2399294173456-10057-A-0-1.flv?wsSecret=75cb834764437d04936f0271fea180f4&wsTime=6b1e5058&ctype=huya_live&fs=bgct&seqid=1797160803583&u=3159885312&sdk_sid=1797148460281&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="大聪明和魏乐乐影院 - 国产警匪片巅峰，哪有什么岁月静好，只不过是有人替我们负重前行" group-title="虎牙/原创",大聪明和魏乐乐影院 - 国产警匪片巅峰，哪有什么岁月静好，只不过是有人替我们负重前行
-http://8.148.8.17:18899/hls/23304691/index.m3u8
+https://al.flv.huya.com/src/1199555769841-1199555769841-5411204630233219072-2399111663138-10057-A-0-1.flv?wsSecret=e1fa77589fd58dadae7e3346c6b0105e&wsTime=6b1e5019&ctype=huya_live&fs=bgct&seqid=1797160750785&u=3160118272&sdk_sid=1797148406573&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="大象放映室 - 她没有当母亲的权利吗？解读9.4分国剧P4" group-title="虎牙/原创",大象放映室 - 她没有当母亲的权利吗？解读9.4分国剧P4
-http://8.148.8.17:18899/hls/21277391/index.m3u8
+https://al.flv.huya.com/src/1199531762115-1199531762115-5308092232211890176-2399063647686-10057-A-0-1.flv?wsSecret=527f97c28020a13390629ad7e5cb0129&wsTime=6b1e501b&ctype=huya_live&fs=bgct&seqid=1797160741964&u=3159593472&sdk_sid=1797148399802&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="大鱼爱路飞 - 黑绝：斑 我想跟你说句陶心窝子的话。" group-title="虎牙/原创",大鱼爱路飞 - 黑绝：斑 我想跟你说句陶心窝子的话。
-http://8.148.8.17:18899/hls/25818873/index.m3u8
+https://al.flv.huya.com/src/1199590495159-1199590495159-5560348735386419200-2399181113774-10057-A-0-1.flv?wsSecret=db36aea1a88a82861b6cfa83e374f66e&wsTime=6b1e5036&ctype=huya_live&fs=bgct&seqid=1797160776682&u=3160747520&sdk_sid=1797148430012&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="大鹅观影 - 《心理罪2》不知者有罪" group-title="虎牙/原创",大鹅观影 - 《心理罪2》不知者有罪
-http://8.148.8.17:18899/hls/30292065/index.m3u8
+https://al.flv.huya.com/src/1199646971414-1199646971414-5802912403611975680-2399294066284-10057-A-0-1.flv?wsSecret=676220a8b1071272908930decce89a78&wsTime=6b1e5052&ctype=huya_live&fs=bgct&seqid=1797160795473&u=3159315968&sdk_sid=1797148454395&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="天天影社 - 僵尸林正英~英叔" group-title="虎牙/原创",天天影社 - 僵尸林正英~英叔
-http://8.148.8.17:18899/hls/29808803/index.m3u8
+https://al.flv.huya.com/src/1199641339050-1199641339050-5778721584432807936-2399282801556-10057-A-0-1.flv?wsSecret=d21cdaa7d4e150313f602df99c678604&wsTime=6b1e5047&ctype=huya_live&fs=bgct&seqid=1797160789369&u=3160548864&sdk_sid=1797148443475&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="天雷鼓鼓说剧 - 风浪越大鱼越贵" group-title="虎牙/原创",天雷鼓鼓说剧 - 风浪越大鱼越贵
-http://8.148.8.17:18899/hls/30277823/index.m3u8
+https://al.flv.huya.com/src/1199646778517-1199646778517-5802083917305479168-2399293680490-10057-A-0-1.flv?wsSecret=469b306aebfab11a76070cf8f6610013&wsTime=6b1e5057&ctype=huya_live&fs=bgct&seqid=1797160810420&u=3161460480&sdk_sid=1797148460965&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="头上在眼前 - 睡在我上铺的兄弟" group-title="虎牙/原创",头上在眼前 - 睡在我上铺的兄弟
-http://8.148.8.17:18899/hls/30307331/index.m3u8
+https://al.flv.huya.com/src/1199647231673-1199647231673-5804030207505465344-2399294586802-10057-A-0-1.flv?wsSecret=f9560eb8d7ee5c5746c2bb2c302f2b91&wsTime=6b1e505c&ctype=huya_live&fs=bgct&seqid=1797160806607&u=3159619840&sdk_sid=1797148464342&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="奇幻冒险家 - 职场重生大佬 千金错位恋" group-title="虎牙/原创",奇幻冒险家 - 职场重生大佬 千金错位恋
-http://8.148.8.17:18899/hls/31003156/index.m3u8
-#EXTINF:-1 tvg-name="奥斯曼影院 - 经典9.8高分电影" group-title="虎牙/原创",奥斯曼影院 - 经典9.8高分电影
-http://8.148.8.17:18899/hls/30509122/index.m3u8
+https://al.flv.huya.com/src/1821263433-1821263433-7822266882135687168-3642650322-10057-A-0-1.flv?wsSecret=6d6bbadd568ac485e5597021412cb150&wsTime=6b1e509e&ctype=huya_live&fs=bgct&seqid=1797160879441&u=3161200640&sdk_sid=1797148531001&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="如来解说 - 开餐厅的耀文哥 栽在胃口大的女人手里" group-title="虎牙/原创",如来解说 - 开餐厅的耀文哥 栽在胃口大的女人手里
-http://8.148.8.17:18899/hls/29856678/index.m3u8
-#EXTINF:-1 tvg-name="娇娇影视 - 鬼吹灯  胡八一  雪莉杨" group-title="虎牙/原创",娇娇影视 - 鬼吹灯  胡八一  雪莉杨
-http://8.148.8.17:18899/hls/31027196/index.m3u8
+https://al.flv.huya.com/src/1199641897059-1199641897059-5781118214838681600-2399283917574-10057-A-0-1.flv?wsSecret=64658ac4e6b2909670c5ac13757d2baa&wsTime=6b1e5048&ctype=huya_live&fs=bgct&seqid=1797160795009&u=3161564416&sdk_sid=1797148445148&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="婧丶 - 荒天帝#完美世界" group-title="虎牙/原创",婧丶 - 荒天帝#完美世界
-http://8.148.8.17:18899/hls/26298751/index.m3u8
+https://al.flv.huya.com/src/1279513775467-1279513775467-16786830520515297280-2559027674390-10057-A-0-1.flv?wsSecret=d12bf470f310cefb47b7d6cc0249dc62&wsTime=6b1e5035&ctype=huya_live&fs=bgct&seqid=1797160767179&u=3159438336&sdk_sid=1797148425623&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="婧婧丶 - 萧火火#王林#斗破/仙逆" group-title="虎牙/原创",婧婧丶 - 萧火火#王林#斗破/仙逆
-http://8.148.8.17:18899/hls/618917/index.m3u8
+https://tx.flv.huya.com/src/437362244-437362244-1878456534485172224-874847944-10057-A-0-1.flv?wsSecret=31991575d3ac19e1f98e3c53ee86c757&wsTime=6b1e50c2&ctype=huya_live&fs=bgct&seqid=1797160912485&u=3160609536&sdk_sid=1797148566354&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="宇宙无敌韩三金 - 智能病毒空降地球人类即将灭亡，6分钟看恐怖科幻片《天外来菌》" group-title="虎牙/原创",宇宙无敌韩三金 - 智能病毒空降地球人类即将灭亡，6分钟看恐怖科幻片《天外来菌》
-http://8.148.8.17:18899/hls/15494057/index.m3u8
+https://al.flv.huya.com/src/1419693862-1419693862-6097538707621937152-3702724262-10057-A-0-1.flv?wsSecret=f138891fe087a06f2196bd6134ef9d49&wsTime=6b1e5001&ctype=huya_live&fs=bgct&seqid=1797160715675&u=3159625728&sdk_sid=1797148373387&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="家里有只小汤圆 - 老李的意大利炮" group-title="虎牙/原创",家里有只小汤圆 - 老李的意大利炮
-http://8.148.8.17:18899/hls/28078466/index.m3u8
+https://al.flv.huya.com/src/1199614883378-1199614883378-5665095338399105024-2399229890212-10057-A-0-1.flv?wsSecret=2a09fbf2c73e5dd1bc43b15eda9ee455&wsTime=6b1e503a&ctype=huya_live&fs=bgct&seqid=1797160773493&u=3159741952&sdk_sid=1797148430751&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="宸艺艺 - 成龙 经典系列  走进回忆" group-title="虎牙/原创",宸艺艺 - 成龙 经典系列  走进回忆
-http://8.148.8.17:18899/hls/31194377/index.m3u8
+https://tx.flv.huya.com/src/1199662956868-1199662956868-7633998905530192824-2399326037192-10057-A-1777429058-1.flv?wsSecret=4cb91e8d40df19385efe420f73240359&wsTime=6b1e50b0&ctype=huya_live&fs=bgct&seqid=1797160893391&u=3160236544&sdk_sid=1797148548717&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小丑讲电影 - 《新少林五祖》第2集" group-title="虎牙/原创",小丑讲电影 - 《新少林五祖》第2集
-http://8.148.8.17:18899/hls/16857432/index.m3u8
+https://al.flv.huya.com/src/1199511997436-1199511997436-5223203582290952192-2399024118328-10057-A-0-1.flv?wsSecret=10dda55a03de665f99b3c3cb296f8c6c&wsTime=6b1e5004&ctype=huya_live&fs=bgct&seqid=1797160734751&u=3160907008&sdk_sid=1797148387458&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小丰爱追剧 - 老家门口唱大戏 比乡村爱情还好看" group-title="虎牙/原创",小丰爱追剧 - 老家门口唱大戏 比乡村爱情还好看
-http://8.148.8.17:18899/hls/30439802/index.m3u8
-#EXTINF:-1 tvg-name="小乔观影 - 高分电影 不间断" group-title="虎牙/原创",小乔观影 - 高分电影 不间断
-http://8.148.8.17:18899/hls/31014063/index.m3u8
+https://al.flv.huya.com/src/1199649386407-1199649386407-5813284719567044608-2399298896270-10057-A-0-1.flv?wsSecret=ca0e794d9ab7d98ef9e2579e4b1e84b3&wsTime=6b1e5074&ctype=huya_live&fs=bgct&seqid=1797160835613&u=3160913152&sdk_sid=1797148488296&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小兔 - 【喜剧片】进来一起笑哈哈" group-title="虎牙/原创",小兔 - 【喜剧片】进来一起笑哈哈
-http://8.148.8.17:18899/hls/30080214/index.m3u8
-#EXTINF:-1 tvg-name="小号黑猫啊 - 搞笑 经典" group-title="虎牙/原创",小号黑猫啊 - 搞笑 经典
-http://8.148.8.17:18899/hls/31302821/index.m3u8
+https://al.flv.huya.com/src/1239543153950-1239543153950-11135014967592353792-2479086431356-10057-A-0-1-aibeauty.flv?wsSecret=a89eb88073c83aef080e5fad336d908a&wsTime=6b1e5037&ctype=huya_live&fs=bgct&seqid=1797160795968&u=3160388352&sdk_sid=1797148450701&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小安追剧 - 抗日剧 满山打鬼子" group-title="虎牙/原创",小安追剧 - 抗日剧 满山打鬼子
-http://8.148.8.17:18899/hls/30439728/index.m3u8
+https://al.flv.huya.com/src/1245781795-1245781795-5350592067477176320-2491687046-10057-A-0-1.flv?wsSecret=6311d33b57578c25d4db98f55e881f75&wsTime=6b1e5072&ctype=huya_live&fs=bgct&seqid=1797160832983&u=3160713472&sdk_sid=1797148486446&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小宋追剧 - 伏击 保卫南京保卫朝天宫国宝" group-title="虎牙/原创",小宋追剧 - 伏击 保卫南京保卫朝天宫国宝
-http://8.148.8.17:18899/hls/30310419/index.m3u8
+https://al.flv.huya.com/src/1199599114986-1199599114986-5597370610448596992-2399198353428-10057-A-0-1.flv?wsSecret=766f89df99a7540050f50c307f5aaecb&wsTime=6b1e5069&ctype=huya_live&fs=bgct&seqid=1797160824355&u=3159961344&sdk_sid=1797148480756&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小小小尼琪N1Ki丶 - 无间道三部" group-title="虎牙/原创",小小小尼琪N1Ki丶 - 无间道三部
-http://8.148.8.17:18899/hls/30571777/index.m3u8
+https://al.flv.huya.com/src/1199651771174-1199651771174-0-2399303665804-10057-A-1790739224-1.flv?wsSecret=d6ea5f99927e2e8cc942a9a593bfdd75&wsTime=6b1e507d&ctype=huya_live&fs=bgct&seqid=1797160846507&u=3160834048&sdk_sid=1797148499499&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小川侃电影 - 高薪聘请保姆照顾陶瓷人偶，诡异事件背后的隐情，《灵偶契约》" group-title="虎牙/原创",小川侃电影 - 高薪聘请保姆照顾陶瓷人偶，诡异事件背后的隐情，《灵偶契约》
-http://8.148.8.17:18899/hls/15870999/index.m3u8
+https://al.flv.huya.com/src/94525224-2699462070-11594101307442462720-2966491422-10057-A-0-1.flv?wsSecret=4c3301e40e8f34e2612671adec5e0cd6&wsTime=6b1e4ffb&ctype=huya_live&fs=bgct&seqid=1797160719284&u=3160110848&sdk_sid=1797148375101&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小师妹说剧 - 一人为周亚夫献计，直接奠定了七王之乱的胜利" group-title="虎牙/原创",小师妹说剧 - 一人为周亚夫献计，直接奠定了七王之乱的胜利
-http://8.148.8.17:18899/hls/19505458/index.m3u8
+https://al.flv.huya.com/src/1279515996551-1279515996551-16796370003656966144-2559032116558-10057-A-0-1.flv?wsSecret=621bb39f25007f77f6e5079ba4987b47&wsTime=6b1e5004&ctype=huya_live&fs=bgct&seqid=1797160739596&u=3159465728&sdk_sid=1797148397933&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小松说剧 - 为什么恋爱一定需要正式表白 #于和伟 #霸道总裁 #刘涛 #我的观影报告 #因为一个片段看了整部剧" group-title="虎牙/原创",小松说剧 - 为什么恋爱一定需要正式表白 #于和伟 #霸道总裁 #刘涛 #我的观影报告 #因为一个片段看了整部剧
-http://8.148.8.17:18899/hls/11593369/index.m3u8
+https://al.flv.huya.com/src/1521206378-1521206378-6533531643976613888-3042536212-10057-A-0-1.flv?wsSecret=0eaf7a71c732f555673331253406a46c&wsTime=6b1e4ffc&ctype=huya_live&fs=bgct&seqid=1797160713420&u=3160319488&sdk_sid=1797148368422&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小琪 - 成龙经典武打动作片" group-title="虎牙/原创",小琪 - 成龙经典武打动作片
-http://8.148.8.17:18899/hls/23829474/index.m3u8
-#EXTINF:-1 tvg-name="小璐影视 - 雍正王朝康熙传皇位正是精彩时传位于四阿哥" group-title="虎牙/原创",小璐影视 - 雍正王朝康熙传皇位正是精彩时传位于四阿哥
-http://8.148.8.17:18899/hls/30655127/index.m3u8
+https://al.flv.huya.com/src/1199561240111-1199561240111-5434699260983508992-2399122603678-10057-A-0-1-aibeauty.flv?wsSecret=b73360dcafe997bc7ecee9abfad1396b&wsTime=6b1e5025&ctype=huya_live&fs=bgct&seqid=1797160757647&u=3161091072&sdk_sid=1797148409635&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小若影视 - 772.第16集｜郭子仪阵亡，朱元璋终于逃出五指山" group-title="虎牙/原创",小若影视 - 772.第16集｜郭子仪阵亡，朱元璋终于逃出五指山
-http://8.148.8.17:18899/hls/29868594/index.m3u8
+https://al.flv.huya.com/src/1199634265463-1199634265463-5748340759602397184-2399268654382-10057-A-0-1.flv?wsSecret=7583e3a1136ed5987050a6d05de58b88&wsTime=6b1e5049&ctype=huya_live&fs=bgct&seqid=1797160786008&u=3159253248&sdk_sid=1797148445175&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小萌主在看剧 - 我要意大利炮" group-title="虎牙/原创",小萌主在看剧 - 我要意大利炮
-http://8.148.8.17:18899/hls/30287258/index.m3u8
-#EXTINF:-1 tvg-name="小虎爱爱 - 50年代的父母愛情故事" group-title="虎牙/原创",小虎爱爱 - 50年代的父母愛情故事
-http://8.148.8.17:18899/hls/31112026/index.m3u8
-#EXTINF:-1 tvg-name="小虎花花 - 经典好剧" group-title="虎牙/原创",小虎花花 - 经典好剧
-http://8.148.8.17:18899/hls/30829449/index.m3u8
+https://al.flv.huya.com/src/1199646893012-1199646893012-5802575669586034688-2399293909480-10057-A-0-1.flv?wsSecret=e92aca0a6432ab04682fb1cdc6fe5741&wsTime=6b1e5052&ctype=huya_live&fs=bgct&seqid=1797160801877&u=3160979968&sdk_sid=1797148454299&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小迷糊 - 老农民 冯远征陈宝国老戏骨无敌演技" group-title="虎牙/原创",小迷糊 - 老农民 冯远征陈宝国老戏骨无敌演技
-http://8.148.8.17:18899/hls/29580971/index.m3u8
+https://al.flv.huya.com/src/1199638698076-1199638698076-5767378687473221632-2399277519608-10057-A-0-1.flv?wsSecret=66a4c9839505ed120027d1282b56c2e4&wsTime=6b1e5045&ctype=huya_live&fs=bgct&seqid=1797160788752&u=3160891648&sdk_sid=1797148441519&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小金很大 - 唐朝好男人 吊丝小职员成为古代高帅富" group-title="虎牙/原创",小金很大 - 唐朝好男人 吊丝小职员成为古代高帅富
-http://8.148.8.17:18899/hls/30307351/index.m3u8
+https://al.flv.huya.com/src/1199579230165-1199579230165-5511965954566782976-2399158583786-10057-A-0-1.flv?wsSecret=96bce7b8cde187c1c3f8a4d03d293383&wsTime=6b1e505d&ctype=huya_live&fs=bgct&seqid=1797160808295&u=3159732224&sdk_sid=1797148465591&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="小马追剧 - 少林寺传奇藏经阁" group-title="虎牙/原创",小马追剧 - 少林寺传奇藏经阁
-http://8.148.8.17:18899/hls/30310431/index.m3u8
+https://al.flv.huya.com/src/1199645790444-1199645790444-5797840176084418560-2399291704344-10057-A-0-1.flv?wsSecret=7afc25ccf9dd8f0cb2af0f821f7c3ac6&wsTime=6b1e5069&ctype=huya_live&fs=bgct&seqid=1797160821340&u=3159564800&sdk_sid=1797148479290&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="岳岳追剧呀 - 老病号 林永健李玉刚王小利" group-title="虎牙/原创",岳岳追剧呀 - 老病号 林永健李玉刚王小利
-http://8.148.8.17:18899/hls/30438843/index.m3u8
+https://al.flv.huya.com/src/1199649390249-1199649390249-5813301220831395840-2399298903954-10057-A-0-1.flv?wsSecret=d6cd992fdd0cd9c0709c9f053014a57a&wsTime=6b1e5077&ctype=huya_live&fs=bgct&seqid=1797160832300&u=3159288064&sdk_sid=1797148491331&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="年年营 - 雪豹坚强岁月 新雪豹！" group-title="虎牙/原创",年年营 - 雪豹坚强岁月 新雪豹！
-http://8.148.8.17:18899/hls/29580970/index.m3u8
+https://al.flv.huya.com/src/1199638692722-1199638692722-5767355692218318848-2399277508900-10057-A-0-1.flv?wsSecret=b687e1cbddc9645eba8bb024daf073d9&wsTime=6b1e5041&ctype=huya_live&fs=bgct&seqid=1797160786228&u=3161069056&sdk_sid=1797148438302&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="幻海航行 - 生命的诞生是不可能的现象？速读科幻神作《不可能的生命与未来》" group-title="虎牙/原创",幻海航行 - 生命的诞生是不可能的现象？速读科幻神作《不可能的生命与未来》
-http://8.148.8.17:18899/hls/17105786/index.m3u8
+https://al.flv.huya.com/src/1199512401451-1199512401451-5224938813503045632-2399024926358-10057-A-0-1.flv?wsSecret=602a6c47f6fee61485fb4d8f646a85c6&wsTime=6b1e5008&ctype=huya_live&fs=bgct&seqid=1797160732383&u=3161021696&sdk_sid=1797148384642&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="庄升秋 - 我爱男保姆 大头大嫂的宝藏剧" group-title="虎牙/原创",庄升秋 - 我爱男保姆 大头大嫂的宝藏剧
-http://8.148.8.17:18899/hls/29581262/index.m3u8
-#EXTINF:-1 tvg-name="影评专员 - 神剧征服 不气盛能叫年轻人吗" group-title="虎牙/原创",影评专员 - 神剧征服 不气盛能叫年轻人吗
-http://8.148.8.17:18899/hls/30311494/index.m3u8
+https://al.flv.huya.com/src/1199638694833-1199638694833-5767364758894280704-2399277513122-10057-A-0-1.flv?wsSecret=ba39e4166917946b54c338d8df6c7983&wsTime=6b1e503d&ctype=huya_live&fs=bgct&seqid=1797160790532&u=3161270016&sdk_sid=1797148441821&ratio=0&t=100&ver=1&sv=2401090219&codec=264
+#EXTINF:-1 tvg-name="影评专员 - 神剧征服 不气盛能叫年轻人吗 " group-title="虎牙/原创",影评专员 - 神剧征服 不气盛能叫年轻人吗 
+https://al.flv.huya.com/src/2201963030-2201963030-9457359200851066880-4404049516-10057-A-0-1.flv?wsSecret=46e55fe6d18dee0c168c93de9576d397&wsTime=6b1e5062&ctype=huya_live&fs=bgct&seqid=1797160815892&u=3160396032&sdk_sid=1797148470595&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="得志未断绝 - 童年回忆~家有儿女~" group-title="虎牙/原创",得志未断绝 - 童年回忆~家有儿女~
-http://8.148.8.17:18899/hls/30523326/index.m3u8
+https://tx.flv.huya.com/src/1199650974351-1199650974351-5820104887114924032-2399302072158-10057-A-0-1.flv?wsSecret=da706a6495a8a677f38b2b2fbdcece86&wsTime=6b1e5075&ctype=huya_live&fs=bgct&seqid=1797160833228&u=3159839232&sdk_sid=1797148490106&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="心曲长城窟 - 雪儿玩游戏" group-title="虎牙/原创",心曲长城窟 - 雪儿玩游戏
-http://8.148.8.17:18899/hls/29925020/index.m3u8
+https://al.flv.huya.com/src/1239543153900-1239543153900-11135014752843988992-2479086431256-10057-A-0-1.flv?wsSecret=64befe05bd699770c599e53bf4f69071&wsTime=6b1e504e&ctype=huya_live&fs=bgct&seqid=1797160792271&u=3159416832&sdk_sid=1797148450799&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="快剧一览 - 美人设局陷总裁出轨，谁知她竟反水帮正直男主？" group-title="虎牙/原创",快剧一览 - 美人设局陷总裁出轨，谁知她竟反水帮正直男主？
-http://8.148.8.17:18899/hls/31002874/index.m3u8
-#EXTINF:-1 tvg-name="念念有声 - 士兵突击 许三多" group-title="虎牙/原创",念念有声 - 士兵突击 许三多
-http://8.148.8.17:18899/hls/30454429/index.m3u8
+https://al.flv.huya.com/src/1199655595119-1199655595119-5839950934557327360-2399311313694-10057-A-0-1.flv?wsSecret=9c002a80fff3e7b244df3b36e347f8d0&wsTime=6b1e509a&ctype=huya_live&fs=bgct&seqid=1797160873278&u=3160751872&sdk_sid=1797148526591&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="思思 - 犯罪片 你追她逃" group-title="虎牙/原创",思思 - 犯罪片 你追她逃
-http://8.148.8.17:18899/hls/30080213/index.m3u8
+https://al.flv.huya.com/src/1239543153949-1239543153949-11135014963297386496-2479086431354-10057-A-0-1-aibeauty.flv?wsSecret=9e45c4268c41534a0d42788d34037b64&wsTime=6b1e5052&ctype=huya_live&fs=bgct&seqid=1797160799270&u=3160272384&sdk_sid=1797148454456&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="怡怡爱喝奶茶 - 华语暴力美学天花板" group-title="虎牙/原创",怡怡爱喝奶茶 - 华语暴力美学天花板
-http://8.148.8.17:18899/hls/31087618/index.m3u8
-#EXTINF:-1 tvg-name="悠悠爱电影 - 星爷  达文西  搞笑" group-title="虎牙/原创",悠悠爱电影 - 星爷  达文西  搞笑
-http://8.148.8.17:18899/hls/30611864/index.m3u8
+https://al.flv.huya.com/src/1199660712845-1199660712845-5861931400357216256-2399321549146-10057-A-0-1.flv?wsSecret=4b2621257c921f23c187bce1bca5725e&wsTime=6b1e50a4&ctype=huya_live&fs=bgct&seqid=1797160880759&u=3160001024&sdk_sid=1797148537005&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="情绪调味料 - 被拐千金掀翻渣男窝，卖鱼摊捡回真大佬" group-title="虎牙/原创",情绪调味料 - 被拐千金掀翻渣男窝，卖鱼摊捡回真大佬
-http://8.148.8.17:18899/hls/31001887/index.m3u8
+https://al.flv.huya.com/src/1199587523890-1199587523890-5547587232203800576-2399175171236-10057-A-0-1.flv?wsSecret=ec301d3b254459a27dc48954d4f0290d&wsTime=6b1e5094&ctype=huya_live&fs=bgct&seqid=1797160861830&u=3159288832&sdk_sid=1797148520858&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="惊奇小剧场 - 古惑仔中最大的恶人乌鸦登场，与洪兴争夺拍卖品造就掀桌名场面"难办，那就都别办了“" group-title="虎牙/原创",惊奇小剧场 - 古惑仔中最大的恶人乌鸦登场，与洪兴争夺拍卖品造就掀桌名场面"难办，那就都别办了“
-http://8.148.8.17:18899/hls/30373013/index.m3u8
-#EXTINF:-1 tvg-name="我叫小凤仙 - 军营里的故事" group-title="虎牙/原创",我叫小凤仙 - 军营里的故事
-http://8.148.8.17:18899/hls/31189469/index.m3u8
+https://al.flv.huya.com/src/1199646293139-1199646293139-5799999234669281280-2399292709734-10057-A-0-1.flv?wsSecret=e7567f381ac743801adf0f6e7b7eae6a&wsTime=6b1e506d&ctype=huya_live&fs=bgct&seqid=1797160831237&u=3161598208&sdk_sid=1797148481244&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="我是三三呀 - 刘三三的美食分享" group-title="虎牙/原创",我是三三呀 - 刘三三的美食分享
-http://8.148.8.17:18899/hls/25105263/index.m3u8
+https://al.flv.huya.com/src/1199579638223-1199579638223-5513718550331654144-2399159399902-10057-A-0-1.flv?wsSecret=1787515505337f1ab38560b79cc55ba2&wsTime=6b1e502b&ctype=huya_live&fs=bgct&seqid=1797160756653&u=3159173376&sdk_sid=1797148416132&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="我是图图很淘气 - 圣母传 懿症大爆发" group-title="虎牙/原创",我是图图很淘气 - 圣母传 懿症大爆发
-http://8.148.8.17:18899/hls/30080227/index.m3u8
-#EXTINF:-1 tvg-name="我是娅娅吖 - 喷火娃，三眼娃、姜子牙-《封神榜》" group-title="虎牙/原创",我是娅娅吖 - 喷火娃，三眼娃、姜子牙-《封神榜》
-http://8.148.8.17:18899/hls/30376663/index.m3u8
+https://al.flv.huya.com/src/1239543153962-1239543153962-11135015019131961344-2479086431380-10057-A-0-1.flv?wsSecret=3d4f03cee2236ee41412ecf8f20ace6c&wsTime=6b1e503a&ctype=huya_live&fs=bgct&seqid=1797160794049&u=3159773696&sdk_sid=1797148451183&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="战士吹沙埃 - 【忽必烈传奇】建元风云" group-title="虎牙/原创",战士吹沙埃 - 【忽必烈传奇】建元风云
-http://8.148.8.17:18899/hls/30344039/index.m3u8
+https://al.flv.huya.com/src/1199648032049-1199648032049-5807467796249968640-2399296187554-10057-A-0-1.flv?wsSecret=da591d5ea5b22deb3c07764202652597&wsTime=6b1e506a&ctype=huya_live&fs=bgct&seqid=1797160827833&u=3161360384&sdk_sid=1797148478769&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="扁豆看电影 - 《假如我是真的》太敢拍了，中国顶级讽刺片！看完我沉默了！" group-title="虎牙/原创",扁豆看电影 - 《假如我是真的》太敢拍了，中国顶级讽刺片！看完我沉默了！
-http://8.148.8.17:18899/hls/16028551/index.m3u8
+https://al.flv.huya.com/src/94525224-2703099090-11609722189397360640-4587890396-10057-A-0-1.flv?wsSecret=7b528c7f3a9997c69dccd61c340f1763&wsTime=6b1e4ff9&ctype=huya_live&fs=bgct&seqid=1797160729013&u=3161037312&sdk_sid=1797148381211&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="搞笑天地 - 虐渣 + 暴富 + 硬刚：三连暴击" group-title="虎牙/原创",搞笑天地 - 虐渣 + 暴富 + 硬刚：三连暴击
-http://8.148.8.17:18899/hls/31002817/index.m3u8
+https://al.flv.huya.com/src/1199655595116-1199655595116-5839950921672425472-2399311313688-10057-A-0-1.flv?wsSecret=3bbd795fc2e383b97ec5e37e8329e95e&wsTime=6b1e5098&ctype=huya_live&fs=bgct&seqid=1797160868720&u=3160103936&sdk_sid=1797148524564&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="敏敏软香肉 - 一人之下" group-title="虎牙/原创",敏敏软香肉 - 一人之下
-http://8.148.8.17:18899/hls/31292911/index.m3u8
+https://al.flv.huya.com/src/1199665289227-1199665289227-0-2399330701910-10057-A-1782071586-1.flv?wsSecret=a660e24445ebe3eec9c6b9557413c74e&wsTime=6b1e50ba&ctype=huya_live&fs=bgct&seqid=1797160907833&u=3161450752&sdk_sid=1797148558416&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="文君看剧 - 110分钟一口气看完世纪悍匪张世豪" group-title="虎牙/原创",文君看剧 - 110分钟一口气看完世纪悍匪张世豪
-http://8.148.8.17:18899/hls/30363916/index.m3u8
+https://al.flv.huya.com/src/1199648365378-1199648365378-5808899433403777024-2399296854212-10057-A-0-1.flv?wsSecret=b6a7838883fb95f680f6c8b81e8d81d4&wsTime=6b1e506d&ctype=huya_live&fs=bgct&seqid=1797160821620&u=3159094016&sdk_sid=1797148481409&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="斌哥漫说 - 悟空的身体竟被抢夺，这该如何是好？15" group-title="虎牙/原创",斌哥漫说 - 悟空的身体竟被抢夺，这该如何是好？15
-http://8.148.8.17:18899/hls/18632116/index.m3u8
-#EXTINF:-1 tvg-name="斗破-萧薰儿 - 蜡笔小新-野原的一家~野原新之助" group-title="虎牙/原创",斗破-萧薰儿 - 蜡笔小新-野原的一家~野原新之助
-http://8.148.8.17:18899/hls/29862625/index.m3u8
+https://al.flv.huya.com/src/1199516152253-1199516152253-5241048385426817024-2399032427962-10057-A-0-1.flv?wsSecret=68cee568e0b720039ff6566e125fcd33&wsTime=6b1e5013&ctype=huya_live&fs=bgct&seqid=1797160738137&u=3160628480&sdk_sid=1797148391932&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="时间之旅 - 盒饭总裁×穿越×仙凡禁忌恋" group-title="虎牙/原创",时间之旅 - 盒饭总裁×穿越×仙凡禁忌恋
-http://8.148.8.17:18899/hls/31002907/index.m3u8
+https://al.flv.huya.com/src/1199655598355-1199655598355-5839964833071497216-2399311320166-10057-A-0-1.flv?wsSecret=cafebbc0cdb2a640038d1bb428e10462&wsTime=6b1e509e&ctype=huya_live&fs=bgct&seqid=1797160873238&u=3159828224&sdk_sid=1797148530159&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="春水不服食 - 港片课代表" group-title="虎牙/原创",春水不服食 - 港片课代表
-http://8.148.8.17:18899/hls/30951533/index.m3u8
+https://al.flv.huya.com/src/1199657972882-1199657972882-0-2399316069220-10057-A-1763880031-1.flv?wsSecret=3fd1fd9f5c1948dd3833d07e9194b3ea&wsTime=6b1e5090&ctype=huya_live&fs=bgct&seqid=1797160856563&u=3159155968&sdk_sid=1797148516110&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="晚晚放映馆 - 经典高分电影 )" group-title="虎牙/原创",晚晚放映馆 - 经典高分电影 )
-http://8.148.8.17:18899/hls/31316013/index.m3u8
+https://al.flv.huya.com/src/1199666072082-1199666072082-7701136429833689326-2399332267620-10057-A-1793061074-1.flv?wsSecret=344088f528e8dd80a51b909aedae77be&wsTime=6b1e50c7&ctype=huya_live&fs=bgct&seqid=1797160919062&u=3160458752&sdk_sid=1797148573520&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="晶晶舔奶盖 - 三叉戟" group-title="虎牙/原创",晶晶舔奶盖 - 三叉戟
-http://8.148.8.17:18899/hls/31040488/index.m3u8
-#EXTINF:-1 tvg-name="暖暖乎乎 - 三叉戟" group-title="虎牙/原创",暖暖乎乎 - 三叉戟
-http://8.148.8.17:18899/hls/31109767/index.m3u8
+https://tx.flv.huya.com/src/1199659811823-1199659811823-5858061540334239744-2399319747102-10057-A-0-1.flv?wsSecret=7ae96a3862561abbf91596842c8ad02b&wsTime=6b1e50a7&ctype=huya_live&fs=bgct&seqid=1797160889284&u=3161568768&sdk_sid=1797148539406&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="暖洋羊洋 - 我要验牌那种电影" group-title="虎牙/原创",暖洋羊洋 - 我要验牌那种电影
-http://8.148.8.17:18899/hls/31295293/index.m3u8
+https://al.flv.huya.com/src/1199665356301-1199665356301-0-2399330836058-10057-A-1782128852-1.flv?wsSecret=cd248ac7d924184fb99b7f99afa0664b&wsTime=6b1e50c3&ctype=huya_live&fs=bgct&seqid=1797160911214&u=3159450624&sdk_sid=1797148569610&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="月光下 - 黑狐之风影 雪豹后传" group-title="虎牙/原创",月光下 - 黑狐之风影 雪豹后传
-http://8.148.8.17:18899/hls/20599549/index.m3u8
+https://al.flv.huya.com/src/1199527170872-1199527170872-5288372993678901248-2399054465200-10057-A-0-1.flv?wsSecret=5119cb48b63fec759ebed548c0db06cb&wsTime=6b1e501f&ctype=huya_live&fs=bgct&seqid=1797160749723&u=3160100096&sdk_sid=1797148405582&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="月月 - All in!下一把是翻盘还是毁灭~" group-title="虎牙/原创",月月 - All in!下一把是翻盘还是毁灭~
-http://8.148.8.17:18899/hls/29982612/index.m3u8
-#EXTINF:-1 tvg-name="木火之灵 - 粤语影视" group-title="虎牙/原创",木火之灵 - 粤语影视
-http://8.148.8.17:18899/hls/31117438/index.m3u8
+https://al.flv.huya.com/src/1239543150690-1239543150690-11135000965998968832-2479086424836-10057-A-0-1-aibeauty.flv?wsSecret=1fa37717623cdbd7ad610760eb9c6354&wsTime=6b1e504a&ctype=huya_live&fs=bgct&seqid=1797160788919&u=3159668480&sdk_sid=1797148446464&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="未来无限可能追寻者 - 亵渎黄仙庙：一纸诡婚索命来" group-title="虎牙/原创",未来无限可能追寻者 - 亵渎黄仙庙：一纸诡婚索命来
-http://8.148.8.17:18899/hls/31002881/index.m3u8
+https://al.flv.huya.com/src/1199655598169-1199655598169-5839964034207580160-2399311319794-10057-A-0-1.flv?wsSecret=ccafdee6189250e3999695418fe3203e&wsTime=6b1e509d&ctype=huya_live&fs=bgct&seqid=1797160870914&u=3159459584&sdk_sid=1797148529275&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="李小哇絮叨叨 - 撞到正第16期" group-title="虎牙/原创",李小哇絮叨叨 - 撞到正第16期
-http://8.148.8.17:18899/hls/18441722/index.m3u8
+https://al.flv.huya.com/src/1199515315044-1199515315044-5237452600151900160-2399030753544-10057-A-0-1.flv?wsSecret=e7a85a88ab751233155c6a3532d353b4&wsTime=6b1e5012&ctype=huya_live&fs=bgct&seqid=1797160736501&u=3160594432&sdk_sid=1797148390429&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="杰克动漫 - 动漫解说一口气看完《龙珠Z》" group-title="虎牙/原创",杰克动漫 - 动漫解说一口气看完《龙珠Z》
-http://8.148.8.17:18899/hls/19757963/index.m3u8
-#EXTINF:-1 tvg-name="林魅眉 - 80、90  经典老电影" group-title="虎牙/原创",林魅眉 - 80、90  经典老电影
-http://8.148.8.17:18899/hls/31228079/index.m3u8
+https://al.flv.huya.com/src/1259512960776-1259512960776-4670961824152158208-2519026045008-10057-A-0-1.flv?wsSecret=37b9e62671dc198b61daa67d4eeb9383&wsTime=6b1e501d&ctype=huya_live&fs=bgct&seqid=1797160746845&u=3160231680&sdk_sid=1797148402190&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="柒言绝剧 - 女孩醋意大发，竟将闺蜜活埋！——《转校生》" group-title="虎牙/原创",柒言绝剧 - 女孩醋意大发，竟将闺蜜活埋！——《转校生》
-http://8.148.8.17:18899/hls/24778726/index.m3u8
-#EXTINF:-1 tvg-name="柔式解压 - 99圆柔式~" group-title="虎牙/原创",柔式解压 - 99圆柔式~
-http://8.148.8.17:18899/hls/30764819/index.m3u8
+https://al.flv.huya.com/src/1199577734802-1199577734802-5505543419386134528-2399155593060-10057-A-0-1.flv?wsSecret=65de7f6de59c908ca3b1258fc7104d79&wsTime=6b1e5030&ctype=huya_live&fs=bgct&seqid=1797160766761&u=3160032000&sdk_sid=1797148422886&ratio=0&t=100&ver=1&sv=2401090219&codec=264
+#EXTINF:-1 tvg-name="柔式解压  - 99圆柔式~" group-title="虎牙/原创",柔式解压  - 99圆柔式~
+https://al.flv.huya.com/src/1239543827783-1239543827783-11137909058290319360-2479087779022-10057-A-0-1.flv?wsSecret=742d259a13b581951b9bd9b11cafe70c&wsTime=6b1e508e&ctype=huya_live&fs=bgct&seqid=1797160863351&u=3161369600&sdk_sid=1797148514251&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="柚柚 - 香港经典动作电影 黄飞鸿方世玉" group-title="虎牙/原创",柚柚 - 香港经典动作电影 黄飞鸿方世玉
-http://8.148.8.17:18899/hls/30080197/index.m3u8
+https://al.flv.huya.com/src/1239543153945-1239543153945-11135014946117517312-2479086431346-10057-A-0-1-aibeauty.flv?wsSecret=81ed91ccc200227d9ba334dcaa230b93&wsTime=6b1e504b&ctype=huya_live&fs=bgct&seqid=1797160791046&u=3159884032&sdk_sid=1797148447749&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="桃屁屁kiss - 啊啊啊啊我好害怕" group-title="虎牙/原创",桃屁屁kiss - 啊啊啊啊我好害怕
-http://8.148.8.17:18899/hls/31312799/index.m3u8
+https://tx.flv.huya.com/src/1199666030555-1199666030555-5884770790896828416-2399332184566-10057-A-0-1.flv?wsSecret=89cd2b53d3dc4c4f149839b960a57c11&wsTime=6b1e50be&ctype=huya_live&fs=bgct&seqid=1797160904634&u=3159452416&sdk_sid=1797148563023&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="楚门聊电影 - 小混混被逼着学习考入警校反手灭了整个黑帮" group-title="虎牙/原创",楚门聊电影 - 小混混被逼着学习考入警校反手灭了整个黑帮
-http://8.148.8.17:18899/hls/16507906/index.m3u8
+https://al.flv.huya.com/src/2322561713-2322561713-9975326600276738048-4645246882-10057-A-0-1.flv?wsSecret=d0c487c17bc6b335b27256fbd44ae480&wsTime=6b1e5006&ctype=huya_live&fs=bgct&seqid=1797160728356&u=3161499648&sdk_sid=1797148378748&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="止戈电影 - 全程压抑到无法呼吸，结局的反转太黑暗，经典悬疑片《夺命感应》" group-title="虎牙/原创",止戈电影 - 全程压抑到无法呼吸，结局的反转太黑暗，经典悬疑片《夺命感应》
-http://8.148.8.17:18899/hls/19863777/index.m3u8
-#EXTINF:-1 tvg-name="水井虎 - 动作 电影" group-title="虎牙/原创",水井虎 - 动作 电影
-http://8.148.8.17:18899/hls/31308706/index.m3u8
+https://al.flv.huya.com/src/1199522933703-1199522933703-5270174491396276224-2399045990862-10057-A-0-1.flv?wsSecret=434b9bc1b5f8b1468a7b8a05972a3b48&wsTime=6b1e4fff&ctype=huya_live&fs=bgct&seqid=1797160741868&u=3161043200&sdk_sid=1797148394043&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="江流杀鸡作食 - 总裁误宠替身甜妻 霸道总裁甜宠妻" group-title="虎牙/原创",江流杀鸡作食 - 总裁误宠替身甜妻 霸道总裁甜宠妻
-http://8.148.8.17:18899/hls/30375485/index.m3u8
-#EXTINF:-1 tvg-name="江爽【柿柿顺意】 - 咱两各论各的 我管你叫哥 你管我叫爸" group-title="虎牙/原创",江爽【柿柿顺意】 - 咱两各论各的 我管你叫哥 你管我叫爸
-http://8.148.8.17:18899/hls/31214889/index.m3u8
-#EXTINF:-1 tvg-name="沐希兔子 - 成龍 A计划 动作喜剧" group-title="虎牙/原创",沐希兔子 - 成龍 A计划 动作喜剧
-http://8.148.8.17:18899/hls/29835225/index.m3u8
-#EXTINF:-1 tvg-name="沫宝儿吖 - 家有儿女~刘星小雪~童年回忆" group-title="虎牙/原创",沫宝儿吖 - 家有儿女~刘星小雪~童年回忆
-http://8.148.8.17:18899/hls/30526426/index.m3u8
+https://al.flv.huya.com/src/1199648019041-1199648019041-5807411927315382272-2399296161538-10057-A-0-1.flv?wsSecret=fe5ea606177e48dd4ae137ad7ca978f1&wsTime=6b1e506e&ctype=huya_live&fs=bgct&seqid=1797160824781&u=3159693568&sdk_sid=1797148482228&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="泛爱心说剧 - 盗墓笔记之云顶天宫第四集解说" group-title="虎牙/原创",泛爱心说剧 - 盗墓笔记之云顶天宫第四集解说
-http://8.148.8.17:18899/hls/14734068/index.m3u8
+https://al.flv.huya.com/src/2202237432-2202237432-9458537748467023872-4404598320-10057-A-0-1.flv?wsSecret=66cbe588538979be50b3ffae873e20de&wsTime=6b1e5000&ctype=huya_live&fs=bgct&seqid=1797160719719&u=3160893952&sdk_sid=1797148372477&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="泪腺收割机 - 拒婚落魄养娃 8 年，前夫成首富归来，竟要和我复婚？" group-title="虎牙/原创",泪腺收割机 - 拒婚落魄养娃 8 年，前夫成首富归来，竟要和我复婚？
-http://8.148.8.17:18899/hls/31001892/index.m3u8
+https://al.flv.huya.com/src/1199655592395-1199655592395-5839939235066413056-2399311308246-10057-A-0-1.flv?wsSecret=25606064ed7c4d8cbd568c15ead0a997&wsTime=6b1e509b&ctype=huya_live&fs=bgct&seqid=1797160874651&u=3160894208&sdk_sid=1797148527408&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="泱泱看剧 - 84分钟一口气看完经典警匪剧《征服》，了解悍匪刘华强的罪恶一生" group-title="虎牙/原创",泱泱看剧 - 84分钟一口气看完经典警匪剧《征服》，了解悍匪刘华强的罪恶一生
-http://8.148.8.17:18899/hls/30373462/index.m3u8
-#EXTINF:-1 tvg-name="浅浅爱电影 - 雍正王朝" group-title="虎牙/原创",浅浅爱电影 - 雍正王朝
-http://8.148.8.17:18899/hls/31274232/index.m3u8
-#EXTINF:-1 tvg-name="涂涂观影团 - 英叔 任老爷上夜班" group-title="虎牙/原创",涂涂观影团 - 英叔 任老爷上夜班
-http://8.148.8.17:18899/hls/30513350/index.m3u8
+https://al.flv.huya.com/src/1199648528409-1199648528409-5809599646217011200-2399297180274-10057-A-0-1.flv?wsSecret=3b887a674baf6e2f04b4080e6f5341c5&wsTime=6b1e506d&ctype=huya_live&fs=bgct&seqid=1797160828275&u=3160630784&sdk_sid=1797148482061&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="涵哥评电影 - 速看惊悚科幻" group-title="虎牙/原创",涵哥评电影 - 速看惊悚科幻
-http://8.148.8.17:18899/hls/16865726/index.m3u8
+https://al.flv.huya.com/src/2242935432-2242935432-9633334327479631872-4485994320-10057-A-0-1.flv?wsSecret=e53c39f3a5895598f10e7f37ea8b8b1f&wsTime=6b1e500c&ctype=huya_live&fs=bgct&seqid=1797160730616&u=3160624640&sdk_sid=1797148384426&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="渐渐不想长大 - 澳门那种电影" group-title="虎牙/原创",渐渐不想长大 - 澳门那种电影
-http://8.148.8.17:18899/hls/31307674/index.m3u8
+https://al.flv.huya.com/src/1199665925808-1199665925808-0-2399331975072-10057-A-1782381945-1.flv?wsSecret=6f0d7c280fae97c0d41a144cec3d374f&wsTime=6b1e50ac&ctype=huya_live&fs=bgct&seqid=1797160901545&u=3159353600&sdk_sid=1797148560320&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="港片大赏 - 集香港电影经典之大作！" group-title="虎牙/原创",港片大赏 - 集香港电影经典之大作！
-http://8.148.8.17:18899/hls/30631706/index.m3u8
+https://al.flv.huya.com/src/1239543465847-1239543465847-11136354555007074304-2479087055150-10057-A-0-1-aibeauty.flv?wsSecret=9d8c626625f5444e37917792d9c2ec5c&wsTime=6b1e507a&ctype=huya_live&fs=bgct&seqid=1797160842787&u=3161034496&sdk_sid=1797148494996&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="灵灵 - 每天都要快乐哦" group-title="虎牙/原创",灵灵 - 每天都要快乐哦
-http://8.148.8.17:18899/hls/30080199/index.m3u8
+https://al.flv.huya.com/src/1239543153947-1239543153947-11135014954707451904-2479086431350-10057-A-0-1-aibeauty.flv?wsSecret=fe8af397abb3b3cc2e25478aee5e6c76&wsTime=6b1e504b&ctype=huya_live&fs=bgct&seqid=1797160792345&u=3160165632&sdk_sid=1797148447948&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="灵魂照妖镜 - 迷影照诡镜，人心胜邪祟" group-title="虎牙/原创",灵魂照妖镜 - 迷影照诡镜，人心胜邪祟
-http://8.148.8.17:18899/hls/31001902/index.m3u8
+https://al.flv.huya.com/src/1259550601821-1259550601821-4832628881414422528-2519101327098-10057-A-0-1.flv?wsSecret=3072f0c51eb11200e606ec216544e47e&wsTime=6b1e509b&ctype=huya_live&fs=bgct&seqid=1797160870976&u=3159771392&sdk_sid=1797148528119&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="炒白果萝卜 - 士兵突击许三多" group-title="虎牙/原创",炒白果萝卜 - 士兵突击许三多
-http://8.148.8.17:18899/hls/30440855/index.m3u8
+https://tx.flv.huya.com/src/1199649403800-1199649403800-5813359421933223936-2399298931056-10057-A-0-1.flv?wsSecret=e7f143ffa7f89b87b19405905793a7ed&wsTime=6b1e5074&ctype=huya_live&fs=bgct&seqid=1797160833299&u=3160091648&sdk_sid=1797148489191&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="熊妹撩电影 - 少女床下藏变态神秘人" group-title="虎牙/原创",熊妹撩电影 - 少女床下藏变态神秘人
-http://8.148.8.17:18899/hls/15966357/index.m3u8
+https://al.flv.huya.com/src/94525224-2703053314-11609525582974418944-239402834-10057-A-0-1.flv?wsSecret=17fe5c8f61ae9b6e46110524ba967857&wsTime=6b1e5003&ctype=huya_live&fs=bgct&seqid=1797160725116&u=3161382656&sdk_sid=1797148375965&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="爱吃蛋蛋糕 - 旧社会西装黑社会" group-title="虎牙/原创",爱吃蛋蛋糕 - 旧社会西装黑社会
-http://8.148.8.17:18899/hls/30995188/index.m3u8
-#EXTINF:-1 tvg-name="爱爱爱看剧 - 雍正的一生" group-title="虎牙/原创",爱爱爱看剧 - 雍正的一生
-http://8.148.8.17:18899/hls/31169587/index.m3u8
-#EXTINF:-1 tvg-name="牙牙陪看 - 搞笑喜剧电影" group-title="虎牙/原创",牙牙陪看 - 搞笑喜剧电影
-http://8.148.8.17:18899/hls/31208081/index.m3u8
+https://al.flv.huya.com/src/1199658752038-1199658752038-0-2399317627532-10057-A-1764345229-1.flv?wsSecret=5f85c6d6484bce6bd460418600010fb3&wsTime=6b1e5093&ctype=huya_live&fs=bgct&seqid=1797160868495&u=3161364480&sdk_sid=1797148519415&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="狗哥吃火锅 - 木叶下忍的战斗！——主线完结篇（改版）" group-title="虎牙/原创",狗哥吃火锅 - 木叶下忍的战斗！——主线完结篇（改版）
-http://8.148.8.17:18899/hls/17269326/index.m3u8
+https://al.flv.huya.com/src/1199512574006-1199512574006-5225679931584806912-2399025271468-10057-A-0-1.flv?wsSecret=63b72b5e0b3f9e1a27a8b53e3a66d36a&wsTime=6b1e500e&ctype=huya_live&fs=bgct&seqid=1797160735432&u=3161239040&sdk_sid=1797148386842&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="狼肉-恐怖游戏 - 美系特异功能流操刀维度游戏 | 控制 1" group-title="虎牙/原创",狼肉-恐怖游戏 - 美系特异功能流操刀维度游戏 | 控制 1
-http://8.148.8.17:18899/hls/27949294/index.m3u8
+https://al.flv.huya.com/src/1199578800639-1199578800639-5510121154444001280-2399157724734-10057-A-0-1.flv?wsSecret=edfc8ac7e99c01ba317ecfbd8af61185&wsTime=6b1e5037&ctype=huya_live&fs=bgct&seqid=1797160772225&u=3160135936&sdk_sid=1797148427944&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="猫眼下的鱼 - 火影人物志" group-title="虎牙/原创",猫眼下的鱼 - 火影人物志
-http://8.148.8.17:18899/hls/20236200/index.m3u8
+https://al.flv.huya.com/src/1199525077688-1199525077688-5279382836854390784-2399050278832-10057-A-0-1.flv?wsSecret=863028aaec4c2f29f664dfdf89556880&wsTime=6b1e5007&ctype=huya_live&fs=bgct&seqid=1797160744765&u=3160656640&sdk_sid=1797148398450&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="玉女林青霞 - 华语影坛最具传奇色彩的顶级巨星“林青霞”邀您同看！" group-title="虎牙/原创",玉女林青霞 - 华语影坛最具传奇色彩的顶级巨星“林青霞”邀您同看！
-http://8.148.8.17:18899/hls/30631751/index.m3u8
+https://al.flv.huya.com/src/1239543465892-1239543465892-11136354748280602624-2479087055240-10057-A-0-1-aibeauty.flv?wsSecret=5e7ed4d7200eaafad8f60703b3307564&wsTime=6b1e5086&ctype=huya_live&fs=bgct&seqid=1797160852134&u=3160312576&sdk_sid=1797148507163&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="玉妮啵啵 - 跳最浪的舞   挨最狠的打" group-title="虎牙/原创",玉妮啵啵 - 跳最浪的舞   挨最狠的打
-http://8.148.8.17:18899/hls/31292904/index.m3u8
+https://al.flv.huya.com/src/1199665287244-1199665287244-0-2399330697944-10057-A-1781711385-1.flv?wsSecret=c096612bf3381087873b7304970b4827&wsTime=6b1e50ba&ctype=huya_live&fs=bgct&seqid=1797160900339&u=3159608832&sdk_sid=1797148558117&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="电影探长官方 - 谁让福特花一千万美金买了对雨刮器？" group-title="虎牙/原创",电影探长官方 - 谁让福特花一千万美金买了对雨刮器？
-http://8.148.8.17:18899/hls/30277705/index.m3u8
+https://al.flv.huya.com/src/1199646779167-1199646779167-5802086709034221568-2399293681790-10057-A-0-1.flv?wsSecret=08e43332c60264c867b3248af115e9ae&wsTime=6b1e5051&ctype=huya_live&fs=bgct&seqid=1797160798171&u=3160245760&sdk_sid=1797148453461&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="电影最TOP - 剧TOP：永远的运动男孩！经典热血动画《灌篮高手》（第五回）" group-title="虎牙/原创",电影最TOP - 剧TOP：永远的运动男孩！经典热血动画《灌篮高手》（第五回）
-http://8.148.8.17:18899/hls/11774959/index.m3u8
+https://al.flv.huya.com/src/94525224-2672048638-11476361513531342848-3153216706-10057-A-0-1.flv?wsSecret=a98309a4db9bfa7eee0ce43651af13b8&wsTime=6b1e4ffc&ctype=huya_live&fs=bgct&seqid=1797160718673&u=3161556480&sdk_sid=1797148368843&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="电影狂人A - 功夫真的斗不过枪吗？4个问题看懂姜文《邪不压正》中的所有隐喻" group-title="虎牙/原创",电影狂人A - 功夫真的斗不过枪吗？4个问题看懂姜文《邪不压正》中的所有隐喻
-http://8.148.8.17:18899/hls/18715610/index.m3u8
-#EXTINF:-1 tvg-name="白桃观影 - 沈腾  飞驰人生  喜剧" group-title="虎牙/原创",白桃观影 - 沈腾  飞驰人生  喜剧
-http://8.148.8.17:18899/hls/31106626/index.m3u8
+https://al.flv.huya.com/src/1447405089-1447405089-6216557521318969344-4349145444-10057-A-0-1.flv?wsSecret=38452ba0cb9d31df4115151b41bd40f8&wsTime=6b1e4ffa&ctype=huya_live&fs=bgct&seqid=1797160733118&u=3159265280&sdk_sid=1797148392238&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="短剧小故事 - 丈夫推娃坠崖骗保！多年后霸总儿子归来，手撕渣男继母" group-title="虎牙/原创",短剧小故事 - 丈夫推娃坠崖骗保！多年后霸总儿子归来，手撕渣男继母
-http://8.148.8.17:18899/hls/31047042/index.m3u8
+https://al.flv.huya.com/src/1199659916495-1199659916495-5858511103151046656-2399319956446-10057-A-0-1.flv?wsSecret=cd4034a0640e6c3d1d369880271d994c&wsTime=6b1e50a3&ctype=huya_live&fs=bgct&seqid=1797160878313&u=3159730432&sdk_sid=1797148535616&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="短剧搞笑社 - 退婚、虐渣、搞事业！黑客大小姐的逆袭路太飒了" group-title="虎牙/原创",短剧搞笑社 - 退婚、虐渣、搞事业！黑客大小姐的逆袭路太飒了
-http://8.148.8.17:18899/hls/31001842/index.m3u8
+https://al.flv.huya.com/src/1199655583917-1199655583917-5839902822333677568-2399311291290-10057-A-0-1.flv?wsSecret=34a8cdfb2a22675d289af9c4a9c0c99a&wsTime=6b1e5097&ctype=huya_live&fs=bgct&seqid=1797160870648&u=3160830208&sdk_sid=1797148523655&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="短剧无极限 - 戴着眼罩跪豪门被验身！天生易孕？这婚是替死局！" group-title="虎牙/原创",短剧无极限 - 戴着眼罩跪豪门被验身！天生易孕？这婚是替死局！
-http://8.148.8.17:18899/hls/31001847/index.m3u8
+https://al.flv.huya.com/src/1199655544855-1199655544855-5839735052321161216-2399311213166-10057-A-0-1.flv?wsSecret=0690128d085e3607cb1d5c2c52e7183d&wsTime=6b1e5098&ctype=huya_live&fs=bgct&seqid=1797160874821&u=3161582336&sdk_sid=1797148524890&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="短剧电影院 - 吹牛逆袭泡千金 竹马不追悔成狗" group-title="虎牙/原创",短剧电影院 - 吹牛逆袭泡千金 竹马不追悔成狗
-http://8.148.8.17:18899/hls/31002899/index.m3u8
+https://al.flv.huya.com/src/1199658861746-1199658861746-5853980990690557952-2399317846948-10057-A-0-1.flv?wsSecret=569799d11a500048837dd87d338d9344&wsTime=6b1e509d&ctype=huya_live&fs=bgct&seqid=1797160872686&u=3159864832&sdk_sid=1797148529464&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="短剧美好人生 - 拒婚带娃消失 8 年，前夫归来竟要毁了我？" group-title="虎牙/原创",短剧美好人生 - 拒婚带娃消失 8 年，前夫归来竟要毁了我？
-http://8.148.8.17:18899/hls/31003159/index.m3u8
+https://al.flv.huya.com/src/1199655596320-1199655596320-5839956092813049856-2399311316096-10057-A-0-1.flv?wsSecret=8cc87f2c9c04e49e8c9991bb1ea2fcc2&wsTime=6b1e50a1&ctype=huya_live&fs=bgct&seqid=1797160882002&u=3161295616&sdk_sid=1797148533191&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="短剧荟萃馆 - 2031 年的冤魂哥哥，竟拨通了 2024 年妹妹的电话！" group-title="虎牙/原创",短剧荟萃馆 - 2031 年的冤魂哥哥，竟拨通了 2024 年妹妹的电话！
-http://8.148.8.17:18899/hls/31079599/index.m3u8
+https://al.flv.huya.com/src/1279520587003-1279520587003-16816085844870823936-2559041297462-10057-A-0-1.flv?wsSecret=4baf693b3bcb352be7ac935ca5f40cbf&wsTime=6b1e50ac&ctype=huya_live&fs=bgct&seqid=1797160894116&u=3161059584&sdk_sid=1797148546227&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="短剧轻松自在 - 逆袭三部曲：du局・骗局・考场" group-title="虎牙/原创",短剧轻松自在 - 逆袭三部曲：du局・骗局・考场
-http://8.148.8.17:18899/hls/31002878/index.m3u8
+https://al.flv.huya.com/src/2272712598-2272712598-9761226281617195008-4545548652-10057-A-0-1.flv?wsSecret=b463664904ac34bc27e11700ba54cc21&wsTime=6b1e509a&ctype=huya_live&fs=bgct&seqid=1797160869981&u=3159908608&sdk_sid=1797148526588&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="硬汉影探 - 塔尔塔洛斯有多厉害，绑架公主尤莉安，连贝利亚都是他的打手！" group-title="虎牙/原创",硬汉影探 - 塔尔塔洛斯有多厉害，绑架公主尤莉安，连贝利亚都是他的打手！
-http://8.148.8.17:18899/hls/24614407/index.m3u8
-#EXTINF:-1 tvg-name="福宝儿丷 - 「 福宝 」半夜闹鬼直播间" group-title="虎牙/原创",福宝儿丷 - 「 福宝 」半夜闹鬼直播间
-http://8.148.8.17:18899/hls/31059425/index.m3u8
+https://al.flv.huya.com/src/1199575902118-1199575902118-5497672101542232064-2399151927692-10057-A-0-1.flv?wsSecret=9b9b460944ee7d5b90ff88f6c7b69af9&wsTime=6b1e502a&ctype=huya_live&fs=bgct&seqid=1797160759987&u=3160320256&sdk_sid=1797148414986&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="科幻梦工场 - 速看科幻片《逃亡僵尸岛》" group-title="虎牙/原创",科幻梦工场 - 速看科幻片《逃亡僵尸岛》
-http://8.148.8.17:18899/hls/15152155/index.m3u8
+https://al.flv.huya.com/src/94525224-2682536056-11521404630860824576-3512313440-10057-A-0-1.flv?wsSecret=fbf33f1797a1b6dcb67d69e53a4d794f&wsTime=6b1e5000&ctype=huya_live&fs=bgct&seqid=1797160718385&u=3160526336&sdk_sid=1797148372579&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="竖子所乐兮 - [正义的重量]大型检察题材电视剧" group-title="虎牙/原创",竖子所乐兮 - [正义的重量]大型检察题材电视剧
-http://8.148.8.17:18899/hls/30307442/index.m3u8
-#EXTINF:-1 tvg-name="米儿乖乖 - 米儿乖乖的直播间" group-title="虎牙/原创",米儿乖乖 - 米儿乖乖的直播间
-http://8.148.8.17:18899/hls/30695262/index.m3u8
-#EXTINF:-1 tvg-name="米饭何首乌粉 - 整kua前女友" group-title="虎牙/原创",米饭何首乌粉 - 整kua前女友
-http://8.148.8.17:18899/hls/30378185/index.m3u8
+https://al.flv.huya.com/src/1199647231848-1199647231848-5804030959124742144-2399294587152-10057-A-0-1.flv?wsSecret=43d1884dbeed675ab2dbc2670d06dcfd&wsTime=6b1e5066&ctype=huya_live&fs=bgct&seqid=1797160818157&u=3159748608&sdk_sid=1797148475389&ratio=0&t=100&ver=1&sv=2401090219&codec=264
+#EXTINF:-1 tvg-name="米饭何首乌粉 - 整kua前女友 " group-title="虎牙/原创",米饭何首乌粉 - 整kua前女友 
+https://al.flv.huya.com/src/1199648583255-1199648583255-5809835207993327616-2399297289966-10057-A-0-1.flv?wsSecret=85427b84cf78ef4b12c77149a7e598a3&wsTime=6b1e5071&ctype=huya_live&fs=bgct&seqid=1797160829645&u=3160152576&sdk_sid=1797148485299&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="细品红楼 - 史上最强孕妇，这孩子怀的极稳。" group-title="虎牙/原创",细品红楼 - 史上最强孕妇，这孩子怀的极稳。
-http://8.148.8.17:18899/hls/30080181/index.m3u8
+https://al.flv.huya.com/src/1239543153930-1239543153930-11135014881693007872-2479086431316-10057-A-0-1.flv?wsSecret=cc89aac8fb141e554fd919c59bc96c93&wsTime=6b1e504b&ctype=huya_live&fs=bgct&seqid=1797160788516&u=3159387392&sdk_sid=1797148447159&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="缔爵丶小阿杜 - 龙珠Z一口气从1看到291集_19" group-title="虎牙/原创",缔爵丶小阿杜 - 龙珠Z一口气从1看到291集_19
-http://8.148.8.17:18899/hls/16755322/index.m3u8
+https://al.flv.huya.com/src/2293333915-2293333915-9849794163732643840-4586791286-10057-A-0-1.flv?wsSecret=d14c342c8727e297a9d7e00d05818ac4&wsTime=6b1e5010&ctype=huya_live&fs=bgct&seqid=1797160732846&u=3159682816&sdk_sid=1797148390335&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="羊羊 - 大片看这里" group-title="虎牙/原创",羊羊 - 大片看这里
-http://8.148.8.17:18899/hls/30080211/index.m3u8
+https://al.flv.huya.com/src/1239543153946-1239543153946-11135014950412484608-2479086431348-10057-A-0-1-aibeauty.flv?wsSecret=3ced5f16721a385feb3f88f9fcfd9333&wsTime=6b1e504c&ctype=huya_live&fs=bgct&seqid=1797160793667&u=3160361984&sdk_sid=1797148448503&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="老P仔动漫 - 灌篮高手回顾8：流川枫蓄力下半场，樱木全力暴扣，湘北终于赢了2" group-title="虎牙/原创",老P仔动漫 - 灌篮高手回顾8：流川枫蓄力下半场，樱木全力暴扣，湘北终于赢了2
-http://8.148.8.17:18899/hls/26510802/index.m3u8
+https://al.flv.huya.com/src/1199599168151-1199599168151-5597598952384888832-2399198459758-10057-A-0-1.flv?wsSecret=4cb9e8480d4a509c8798b16f8c2f8327&wsTime=6b1e5027&ctype=huya_live&fs=bgct&seqid=1797160764488&u=3159176704&sdk_sid=1797148423954&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="老微讲故事 - 这电影解说绝了" group-title="虎牙/原创",老微讲故事 - 这电影解说绝了
-http://8.148.8.17:18899/hls/27693540/index.m3u8
+https://al.flv.huya.com/src/1279543518742-1279543518742-16914576913916231680-2559087160940-10057-A-0-1.flv?wsSecret=e8b9794402edbc89db91ca900d5d67b4&wsTime=6b1e503b&ctype=huya_live&fs=bgct&seqid=1797160777713&u=3160583424&sdk_sid=1797148431684&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="自由进行时 - 隐忍三年被欺辱，母亲亮身份后，全家族跪了" group-title="虎牙/原创",自由进行时 - 隐忍三年被欺辱，母亲亮身份后，全家族跪了
-http://8.148.8.17:18899/hls/31003157/index.m3u8
+https://al.flv.huya.com/src/2338366811-2338366811-10043208979296813056-4676857078-10057-A-0-1.flv?wsSecret=629a161187cde5862d65ac2746a8d0a1&wsTime=6b1e50a1&ctype=huya_live&fs=bgct&seqid=1797160873674&u=3159181568&sdk_sid=1797148533121&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="良少聊漫威 - 《毒液》，漫威史上让人反胃的英雄，邪恶的毒液化身正义保护地球" group-title="虎牙/原创",良少聊漫威 - 《毒液》，漫威史上让人反胃的英雄，邪恶的毒液化身正义保护地球
-http://8.148.8.17:18899/hls/25523725/index.m3u8
-#EXTINF:-1 tvg-name="若芸芸 - 经典 僵尸电影" group-title="虎牙/原创",若芸芸 - 经典 僵尸电影
-http://8.148.8.17:18899/hls/31217965/index.m3u8
+https://al.flv.huya.com/src/1199582668017-1199582668017-5526731416475271168-2399165459490-10057-A-0-1.flv?wsSecret=f46992e9506a87709b34a0869ebd674d&wsTime=6b1e5014&ctype=huya_live&fs=bgct&seqid=1797160761853&u=3160020480&sdk_sid=1797148418023&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="荒爷求生007 - 荒野独居第5季诞生史上最具争议冠军，大佬挨饿60天赢走350万大奖 #荒野独居 #野外生存  #纪录片充电计划" group-title="虎牙/原创",荒爷求生007 - 荒野独居第5季诞生史上最具争议冠军，大佬挨饿60天赢走350万大奖 #荒野独居 #野外生存  #纪录片充电计划
-http://8.148.8.17:18899/hls/29468771/index.m3u8
+https://al.flv.huya.com/src/1199565976112-1199565976112-5455040230392332288-2399132075680-10057-A-0-1.flv?wsSecret=490975615a7563c2b080ffc33c508c66&wsTime=6b1e5045&ctype=huya_live&fs=bgct&seqid=1797160784628&u=3159858688&sdk_sid=1797148441430&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="荒野大世界 - 荒野求生45" group-title="虎牙/原创",荒野大世界 - 荒野求生45
-http://8.148.8.17:18899/hls/30298239/index.m3u8
+https://al.flv.huya.com/src/1279518930600-1279518930600-16808971648156827648-2559037984656-10057-A-0-1.flv?wsSecret=e60a0e04ce543e16d75c9ef6ba80d34d&wsTime=6b1e5059&ctype=huya_live&fs=bgct&seqid=1797160807460&u=3160420608&sdk_sid=1797148462067&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="荒野求生影探 - 10人蒙古荒野求生，狩猎肥美松鸡、连竿四条河鳟、炭烤蚱蜢" group-title="虎牙/原创",荒野求生影探 - 10人蒙古荒野求生，狩猎肥美松鸡、连竿四条河鳟、炭烤蚱蜢
-http://8.148.8.17:18899/hls/28556708/index.m3u8
+https://al.flv.huya.com/src/1199625983298-1199625983298-5712769131787321344-2399252090052-10057-A-0-1.flv?wsSecret=c7fcedb70d23e95940aa83a2930b7b70&wsTime=6b1e503d&ctype=huya_live&fs=bgct&seqid=1797160775827&u=3159546112&sdk_sid=1797148433850&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="荧儿 - 李连杰系列 武打高产王" group-title="虎牙/原创",荧儿 - 李连杰系列 武打高产王
-http://8.148.8.17:18899/hls/23903106/index.m3u8
+https://al.flv.huya.com/src/1199564067003-1199564067003-5446840669672833024-2399128257462-10057-A-0-1-aibeauty.flv?wsSecret=fa3204dd9cdaaab6f3edf7e782e13d78&wsTime=6b1e5023&ctype=huya_live&fs=bgct&seqid=1797160754190&u=3160765696&sdk_sid=1797148407449&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="莫西西西西 - 我的绝密生涯 潜伏关郁达" group-title="虎牙/原创",莫西西西西 - 我的绝密生涯 潜伏关郁达
-http://8.148.8.17:18899/hls/30312372/index.m3u8
+https://al.flv.huya.com/src/1199645804280-1199645804280-5797899601251926016-2399291732016-10057-A-0-1.flv?wsSecret=210af4e715c233eb7c506578e86e67fb&wsTime=6b1e5065&ctype=huya_live&fs=bgct&seqid=1797160821526&u=3160958720&sdk_sid=1797148474031&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="蒲公英电影 - 10人荒野求生，大佬狩猎捕鱼吃到爽，菜鸟连饿十天未开荤，纪录片" group-title="虎牙/原创",蒲公英电影 - 10人荒野求生，大佬狩猎捕鱼吃到爽，菜鸟连饿十天未开荤，纪录片
-http://8.148.8.17:18899/hls/28806637/index.m3u8
+https://al.flv.huya.com/src/1199629100741-1199629100741-5726158447519465472-2399258324938-10057-A-0-1.flv?wsSecret=0cb34a722857a83c0dbe635108f235c1&wsTime=6b1e5043&ctype=huya_live&fs=bgct&seqid=1797160787568&u=3160583168&sdk_sid=1797148441540&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="蓬蓬带你看剧 - 刀光枪影 十里洋场上海滩" group-title="虎牙/原创",蓬蓬带你看剧 - 刀光枪影 十里洋场上海滩
-http://8.148.8.17:18899/hls/30309986/index.m3u8
+https://al.flv.huya.com/src/1199645798389-1199645798389-5797874299599585280-2399291720234-10057-A-0-1.flv?wsSecret=1673e43dc90c83870ebc3c27371698de&wsTime=6b1e5065&ctype=huya_live&fs=bgct&seqid=1797160816444&u=3159682560&sdk_sid=1797148473934&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="蔓蔓绘梦 - 欠他一张电影票" group-title="虎牙/原创",蔓蔓绘梦 - 欠他一张电影票
-http://8.148.8.17:18899/hls/31160635/index.m3u8
+https://al.flv.huya.com/src/1199662148871-1199662148871-0-2399324421198-10057-A-1770882913-1.flv?wsSecret=f98c7f700103298ad09374341070dc1c&wsTime=6b1e50ac&ctype=huya_live&fs=bgct&seqid=1797160890007&u=3160303360&sdk_sid=1797148545072&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="薇薇ol - 林正英经典鬼片恐怖电影僵尸先生僵尸叔叔" group-title="虎牙/原创",薇薇ol - 林正英经典鬼片恐怖电影僵尸先生僵尸叔叔
-http://8.148.8.17:18899/hls/30712548/index.m3u8
+https://al.flv.huya.com/src/1199653561746-1199653561746-5831217664021757952-2399307246948-10057-A-0-1.flv?wsSecret=6133123d80d331760e6acf1511485b19&wsTime=6b1e506d&ctype=huya_live&fs=bgct&seqid=1797160855130&u=3160893440&sdk_sid=1797148507890&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="虎桥路关羽 - 中华小当家高清4K" group-title="虎牙/原创",虎桥路关羽 - 中华小当家高清4K
-http://8.148.8.17:18899/hls/30613314/index.m3u8
+https://al.flv.huya.com/src/1199652310692-1199652310692-5825844428006227968-2399304744840-10057-A-0-1.flv?wsSecret=d86e0baece84253cf99966f1f8f0bb74&wsTime=6b1e5078&ctype=huya_live&fs=bgct&seqid=1797160841153&u=3161275392&sdk_sid=1797148492421&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="虎虎剧社呀 - 花戎1/3" group-title="虎牙/原创",虎虎剧社呀 - 花戎1/3
-http://8.148.8.17:18899/hls/29831106/index.m3u8
+https://al.flv.huya.com/src/1199641579860-1199641579860-5779755855507357696-2399283283176-10057-A-0-1.flv?wsSecret=b541756942340bb0e443ad95aea1f7c4&wsTime=6b1e504c&ctype=huya_live&fs=bgct&seqid=1797160797880&u=3161475584&sdk_sid=1797148448366&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="西哥来了 - 父亲做过让你印象深刻的事是什么？" group-title="虎牙/原创",西哥来了 - 父亲做过让你印象深刻的事是什么？
-http://8.148.8.17:18899/hls/10849208/index.m3u8
+https://al.flv.huya.com/src/60637426-60637426-260435761583620096-2125253048-10057-A-0-1.flv?wsSecret=5e45676eed1cef6dcd5437181550dd6c&wsTime=6b1e4ffc&ctype=huya_live&fs=bgct&seqid=1797160710195&u=3159562496&sdk_sid=1797148368154&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="西西姐姐 - 光影·康杰张若昀立志投身于抗战事业" group-title="虎牙/原创",西西姐姐 - 光影·康杰张若昀立志投身于抗战事业
-http://8.148.8.17:18899/hls/29581116/index.m3u8
+https://al.flv.huya.com/src/1199551558293-1199551558293-5393116169307684864-2399103240042-10057-A-0-1.flv?wsSecret=f765803e71aed1d6126da6bfb1a2ad98&wsTime=6b1e5044&ctype=huya_live&fs=bgct&seqid=1797160784544&u=3159924224&sdk_sid=1797148441090&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="西部影坛 - 大话西游之爱你一万年" group-title="虎牙/原创",西部影坛 - 大话西游之爱你一万年
-http://8.148.8.17:18899/hls/30311497/index.m3u8
-#EXTINF:-1 tvg-name="视觉、一颗菜 - 晚上就应该看这种 真人主在线" group-title="虎牙/原创",视觉、一颗菜 - 晚上就应该看这种 真人主在线
-http://8.148.8.17:18899/hls/25154601/index.m3u8
+https://al.flv.huya.com/src/1199647282580-1199647282580-5804248851405602816-2399294688616-10057-A-0-1.flv?wsSecret=b69f87539549fc3e9413e3a8abf55445&wsTime=6b1e5064&ctype=huya_live&fs=bgct&seqid=1797160815345&u=3159611648&sdk_sid=1797148473112&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="诗语墨 - 冲出月亮岛 抗战越狱剧" group-title="虎牙/原创",诗语墨 - 冲出月亮岛 抗战越狱剧
-http://8.148.8.17:18899/hls/30312383/index.m3u8
+https://al.flv.huya.com/src/1199645807065-1199645807065-5797911562735845376-2399291737586-10057-A-0-1.flv?wsSecret=6aafa9cc5ad2cbbc5b8644ce13e75c4c&wsTime=6b1e5066&ctype=huya_live&fs=bgct&seqid=1797160816109&u=3159481600&sdk_sid=1797148474384&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="诡计腰柳中空 - 【超级教师】飞车党老大和哲理老师" group-title="虎牙/原创",诡计腰柳中空 - 【超级教师】飞车党老大和哲理老师
-http://8.148.8.17:18899/hls/30307341/index.m3u8
+https://al.flv.huya.com/src/1199647232622-1199647232622-5804034283429429248-2399294588700-10057-A-0-1.flv?wsSecret=1a9d387d19bbb80f7ace3eb373eaaa62&wsTime=6b1e5060&ctype=huya_live&fs=bgct&seqid=1797160816778&u=3161061632&sdk_sid=1797148468881&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="谁能管管我 - 洪金宝元彪成龙三兄弟" group-title="虎牙/原创",谁能管管我 - 洪金宝元彪成龙三兄弟
-http://8.148.8.17:18899/hls/31298889/index.m3u8
+https://tx.flv.huya.com/src/1199665504079-1199665504079-0-2399331131614-10057-A-1782380892-1.flv?wsSecret=87b5d1b0ffb0af98ea938cf8aa6d8c02&wsTime=6b1e50be&ctype=huya_live&fs=bgct&seqid=1797160919185&u=3161521920&sdk_sid=1797148569490&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="越哥说电影 - 【越哥】《洛城机密》" group-title="虎牙/原创",越哥说电影 - 【越哥】《洛城机密》
-http://8.148.8.17:18899/hls/15894162/index.m3u8
+https://al.flv.huya.com/src/94525224-2700236716-11597428386678439936-2112795098-10057-A-0-1.flv?wsSecret=b4ec464f9835674e07b40cb0256a5b9a&wsTime=6b1e5003&ctype=huya_live&fs=bgct&seqid=1797160716056&u=3159131136&sdk_sid=1797148375700&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="越式酥麻 - 越式酥麻的直播间" group-title="虎牙/原创",越式酥麻 - 越式酥麻的直播间
-http://8.148.8.17:18899/hls/30764818/index.m3u8
+https://tx.flv.huya.com/src/1239543827782-1239543827782-11137909053995352064-2479087779020-10057-A-0-1.flv?wsSecret=2725675c00199e3cb80253f3c45dc831&wsTime=6b1e5088&ctype=huya_live&fs=bgct&seqid=1797160856550&u=3161166848&sdk_sid=1797148508242&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="越式酥麻 - 还没被封！快来看！" group-title="虎牙/原创",越式酥麻 - 还没被封！快来看！
-http://8.148.8.17:18899/hls/30764822/index.m3u8
+https://al.flv.huya.com/src/1239543827786-1239543827786-11137909071175221248-2479087779028-10057-A-0-1.flv?wsSecret=4e038d3984d6bb136c82a9d065b7ff3c&wsTime=6b1e5089&ctype=huya_live&fs=bgct&seqid=1797160853309&u=3159873280&sdk_sid=1797148510054&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="辟哥影视 - 我是一颗小虎牙" group-title="虎牙/原创",辟哥影视 - 我是一颗小虎牙
-http://8.148.8.17:18899/hls/27653235/index.m3u8
+https://al.flv.huya.com/src/1199532114667-1199532114667-5309606431522029568-2399064352790-10057-A-0-1.flv?wsSecret=ddbf928d2494fa5aaf62510fed2cd454&wsTime=6b1e5034&ctype=huya_live&fs=bgct&seqid=1797160769032&u=3160211456&sdk_sid=1797148424456&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="酱婶儿电影 - 小伙意外流落荒岛，开局获得最强搭档！" group-title="虎牙/原创",酱婶儿电影 - 小伙意外流落荒岛，开局获得最强搭档！
-http://8.148.8.17:18899/hls/24396474/index.m3u8
+https://al.flv.huya.com/src/1199572964477-1199572964477-5485055029519843328-2399146052410-10057-A-0-1.flv?wsSecret=7c48ffae91d64f1ee3141ae28ea6d56c&wsTime=6b1e5025&ctype=huya_live&fs=bgct&seqid=1797160758489&u=3161432832&sdk_sid=1797148409142&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="释小龙-少林小子 - 释小龙电影合集" group-title="虎牙/原创",释小龙-少林小子 - 释小龙电影合集
-http://8.148.8.17:18899/hls/30631747/index.m3u8
+https://al.flv.huya.com/src/1239543465888-1239543465888-11136354731100733440-2479087055232-10057-A-0-1.flv?wsSecret=eb3834add1b324f55a82474ef747a8bb&wsTime=6b1e5082&ctype=huya_live&fs=bgct&seqid=1797160852243&u=3161369856&sdk_sid=1797148503142&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="重庆火锅青岚黄麻鸡 - 开心边角料 乔杉修睿葛家葛事" group-title="虎牙/原创",重庆火锅青岚黄麻鸡 - 开心边角料 乔杉修睿葛家葛事
-http://8.148.8.17:18899/hls/30342855/index.m3u8
-#EXTINF:-1 tvg-name="野草花开 - 80.90怀旧" group-title="虎牙/原创",野草花开 - 80.90怀旧
-http://8.148.8.17:18899/hls/31238761/index.m3u8
+https://al.flv.huya.com/src/1199602432326-1199602432326-5611618477258309632-2399204988108-10057-A-0-1.flv?wsSecret=bf3439ac983efb860dfda3c3402e6d4b&wsTime=6b1e506c&ctype=huya_live&fs=bgct&seqid=1797160826410&u=3160469760&sdk_sid=1797148480825&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="鑫鑫影视 - 【乱世丽人】" group-title="虎牙/原创",鑫鑫影视 - 【乱世丽人】
-http://8.148.8.17:18899/hls/30439676/index.m3u8
-#EXTINF:-1 tvg-name="锦瑟夜未央 - 童年美好回忆  家有儿女" group-title="虎牙/原创",锦瑟夜未央 - 童年美好回忆  家有儿女
-http://8.148.8.17:18899/hls/31141838/index.m3u8
+https://al.flv.huya.com/src/1199649387942-1199649387942-5813291312341843968-2399298899340-10057-A-0-1.flv?wsSecret=3181444d9881404610debde8067970ff&wsTime=6b1e5072&ctype=huya_live&fs=bgct&seqid=1797160831739&u=3160391936&sdk_sid=1797148486458&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="阿光影视 - 大盛魁 草原商贸帝国的兴衰史" group-title="虎牙/原创",阿光影视 - 大盛魁 草原商贸帝国的兴衰史
-http://8.148.8.17:18899/hls/30292086/index.m3u8
+https://al.flv.huya.com/src/1199646966896-1199646966896-5802892998949732352-2399294057248-10057-A-0-1.flv?wsSecret=2da3fac1a431ec97ac53586fc01b4dd1&wsTime=6b1e5059&ctype=huya_live&fs=bgct&seqid=1797160805529&u=3160169216&sdk_sid=1797148461118&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="阿斗归来了 - 老师伪造假视频诽谤学生《3年A班》第4期" group-title="虎牙/原创",阿斗归来了 - 老师伪造假视频诽谤学生《3年A班》第4期
-http://8.148.8.17:18899/hls/13303478/index.m3u8
+https://al.flv.huya.com/src/94525224-2583571962-11096357083652554752-3503038830-10057-A-0-1.flv?wsSecret=e60b9665ced6fa87f797e49847325d6e&wsTime=6b1e4ffe&ctype=huya_live&fs=bgct&seqid=1797160715019&u=3160273408&sdk_sid=1797148370201&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="阿森观影团 - 中国神探 中国的福尔摩斯" group-title="虎牙/原创",阿森观影团 - 中国神探 中国的福尔摩斯
-http://8.148.8.17:18899/hls/30292074/index.m3u8
+https://al.flv.huya.com/src/1199646967732-1199646967732-5802896589542391808-2399294058920-10057-A-0-1.flv?wsSecret=f340fd0c0453dd4f53cad659ee9f2ad9&wsTime=6b1e5053&ctype=huya_live&fs=bgct&seqid=1797160800666&u=3160286464&sdk_sid=1797148455797&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="阿涛影视 - 我的兄弟叫顺溜姐妹篇 我的父亲是板凳" group-title="虎牙/原创",阿涛影视 - 我的兄弟叫顺溜姐妹篇 我的父亲是板凳
-http://8.148.8.17:18899/hls/30292047/index.m3u8
+https://al.flv.huya.com/src/1199646966845-1199646966845-5802892779906400256-2399294057146-10057-A-0-1.flv?wsSecret=6fa13da92e1f8cc031bff9683c713f22&wsTime=6b1e5056&ctype=huya_live&fs=bgct&seqid=1797160806490&u=3161067776&sdk_sid=1797148458569&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="阿良说美剧 - 美剧《越狱》第十四集，迈克尔的救哥哥的计划，竟被妈宝男发现" group-title="虎牙/原创",阿良说美剧 - 美剧《越狱》第十四集，迈克尔的救哥哥的计划，竟被妈宝男发现
-http://8.148.8.17:18899/hls/20488841/index.m3u8
+https://al.flv.huya.com/src/1199526558405-1199526558405-5285742467944022016-2399053240266-10057-A-0-1.flv?wsSecret=90c5d72eaadbaf937ae4d5e47809b5f4&wsTime=6b1e501f&ctype=huya_live&fs=bgct&seqid=1797160755457&u=3161376768&sdk_sid=1797148406329&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="陈年三百零六斤 - 【班班说电影】几分钟看科幻大片《X战警-背水一战》" group-title="虎牙/原创",陈年三百零六斤 - 【班班说电影】几分钟看科幻大片《X战警-背水一战》
-http://8.148.8.17:18899/hls/17259151/index.m3u8
+https://al.flv.huya.com/src/2245800062-2245800062-9645637819644772352-4491723580-10057-A-0-1.flv?wsSecret=b3844db7514d309cc653128944b911e8&wsTime=6b1e500d&ctype=huya_live&fs=bgct&seqid=1797160727163&u=3159385600&sdk_sid=1797148385813&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="雨落人间女神 - 古灵精探" group-title="虎牙/原创",雨落人间女神 - 古灵精探
-http://8.148.8.17:18899/hls/31091289/index.m3u8
+https://al.flv.huya.com/src/1199660763772-1199660763772-0-2399321651000-10057-A-1768534407-1.flv?wsSecret=c060d52e672bb533cdf5cfb656f28d34&wsTime=6b1e50ac&ctype=huya_live&fs=bgct&seqid=1797160893258&u=3160959232&sdk_sid=1797148545761&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="雪布林 - 白鹿原 白鹿原上有白鹿，世间再无陈忠实" group-title="虎牙/原创",雪布林 - 白鹿原 白鹿原上有白鹿，世间再无陈忠实
-http://8.148.8.17:18899/hls/30311504/index.m3u8
-#EXTINF:-1 tvg-name="雪月风華 - 经典悬疑剧 狄仁杰" group-title="虎牙/原创",雪月风華 - 经典悬疑剧 狄仁杰
-http://8.148.8.17:18899/hls/31233208/index.m3u8
+https://al.flv.huya.com/src/1199637826638-1199637826638-5763635889762729984-2399275776732-10057-A-0-1.flv?wsSecret=ee4c8caf118b076717a8f28e71d90477&wsTime=6b1e5065&ctype=huya_live&fs=bgct&seqid=1797160818737&u=3160277504&sdk_sid=1797148473903&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="雪见 - 幂幂的直播间" group-title="虎牙/原创",雪见 - 幂幂的直播间
-http://8.148.8.17:18899/hls/30765312/index.m3u8
-#EXTINF:-1 tvg-name="露珠宝贝的梦幻城堡 - 动感超人~哔哔哔~" group-title="虎牙/原创",露珠宝贝的梦幻城堡 - 动感超人~哔哔哔~
-http://8.148.8.17:18899/hls/31239976/index.m3u8
+https://al.flv.huya.com/src/1239543828272-1239543828272-11137911158529327104-2479087780000-10057-A-0-1.flv?wsSecret=655265bd21f002a071ac59e6f184cf04&wsTime=6b1e508e&ctype=huya_live&fs=bgct&seqid=1797160858603&u=3160111872&sdk_sid=1797148514416&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="青年电影馆 - 成龙：我3岁会讲法文，30岁不会看餐牌" group-title="虎牙/原创",青年电影馆 - 成龙：我3岁会讲法文，30岁不会看餐牌
-http://8.148.8.17:18899/hls/21388479/index.m3u8
+https://al.flv.huya.com/src/1199532722561-1199532722561-5312217316371464192-2399065568578-10057-A-0-1.flv?wsSecret=7cbcc6c15927c107050319633511cef6&wsTime=6b1e5006&ctype=huya_live&fs=bgct&seqid=1797160742391&u=3159702272&sdk_sid=1797148399804&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="非凡武林 - 经典港片最嚣张的反派演员，影迷戏称亚洲版史泰龙《于荣光》" group-title="虎牙/原创",非凡武林 - 经典港片最嚣张的反派演员，影迷戏称亚洲版史泰龙《于荣光》
-http://8.148.8.17:18899/hls/21674665/index.m3u8
+https://al.flv.huya.com/src/1279520922847-1279520922847-16817528283867381760-2559041969150-10057-A-0-1.flv?wsSecret=d86cb3168e64bf1287b541da3fe359bd&wsTime=6b1e5023&ctype=huya_live&fs=bgct&seqid=1797160756926&u=3161062144&sdk_sid=1797148409027&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="音乐小石榴 - 杨千嬅在成都演唱会演唱《少女的祈祷》，泪洒现场引发全场大合唱" group-title="虎牙/原创",音乐小石榴 - 杨千嬅在成都演唱会演唱《少女的祈祷》，泪洒现场引发全场大合唱
-http://8.148.8.17:18899/hls/17091681/index.m3u8
-#EXTINF:-1 tvg-name="飞燕剧场 - 宋小宝赵本山 东北搞笑喜剧" group-title="虎牙/原创",飞燕剧场 - 宋小宝赵本山 东北搞笑喜剧
-http://8.148.8.17:18899/hls/30705109/index.m3u8
+https://al.flv.huya.com/src/1199512344405-1199512344405-5224693802798678016-2399024812266-10057-A-0-1.flv?wsSecret=0c8cfde9135c783f8ecb8c9a86027428&wsTime=6b1e5004&ctype=huya_live&fs=bgct&seqid=1797160733838&u=3161458944&sdk_sid=1797148384389&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="驴子爱影视 - [28岁未成年]回到17岁的高中校园" group-title="虎牙/原创",驴子爱影视 - [28岁未成年]回到17岁的高中校园
-http://8.148.8.17:18899/hls/20380270/index.m3u8
+https://al.flv.huya.com/src/1279521001221-1279521001221-16817864897634238464-2559042125898-10057-A-0-1.flv?wsSecret=d1b8c5e1405dd523058bfe7968f2fe45&wsTime=6b1e5018&ctype=huya_live&fs=bgct&seqid=1797160740001&u=3159947520&sdk_sid=1797148396456&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="鱼丸说电影 - 鱼丸电影更新啦！（复仇者联盟）" group-title="虎牙/原创",鱼丸说电影 - 鱼丸电影更新啦！（复仇者联盟）
-http://8.148.8.17:18899/hls/16615910/index.m3u8
+https://al.flv.huya.com/src/1444281068-1444281068-6203139953291952128-4657213132-10057-A-0-1.flv?wsSecret=50f25c2831387a549f45da7f0a006b93&wsTime=6b1e500f&ctype=huya_live&fs=bgct&seqid=1797160734884&u=3160433664&sdk_sid=1797148389440&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="鸳鸯入帘青 - 张震讲故事 童年经典" group-title="虎牙/原创",鸳鸯入帘青 - 张震讲故事 童年经典
-http://8.148.8.17:18899/hls/30380969/index.m3u8
-#EXTINF:-1 tvg-name="鹿儿影视 - 神探狄仁杰  57明白 元芳 神断狄仁杰" group-title="虎牙/原创",鹿儿影视 - 神探狄仁杰  57明白 元芳 神断狄仁杰
-http://8.148.8.17:18899/hls/30986994/index.m3u8
+https://al.flv.huya.com/src/1199648617223-1199648617223-5809981099442438144-2399297357902-10057-A-0-1.flv?wsSecret=6c2f643dcd436c5cdc13874406defe32&wsTime=6b1e5071&ctype=huya_live&fs=bgct&seqid=1797160831655&u=3160614656&sdk_sid=1797148485504&ratio=0&t=100&ver=1&sv=2401090219&codec=264
 #EXTINF:-1 tvg-name="黄口咸阳树 - 父母爱情，记录那个年代的相亲相爱" group-title="虎牙/原创",黄口咸阳树 - 父母爱情，记录那个年代的相亲相爱
-http://8.148.8.17:18899/hls/30692708/index.m3u8
-#EXTINF:-1 tvg-name="齐鲁影视 - 雍正大帝~传奇一生 雍正王朝~九子夺嫡" group-title="虎牙/原创",齐鲁影视 - 雍正大帝~传奇一生 雍正王朝~九子夺嫡
-http://8.148.8.17:18899/hls/29807061/index.m3u8
+https://al.flv.huya.com/src/1199653234988-1199653234988-5829814249098051584-2399306593432-10057-A-0-1.flv?wsSecret=f4ae286528ddacf9b365b5c6d60de4ef&wsTime=6b1e5085&ctype=huya_live&fs=bgct&seqid=1797160849288&u=3160017664&sdk_sid=1797148505469&ratio=0&t=100&ver=1&sv=2401090219&codec=264
